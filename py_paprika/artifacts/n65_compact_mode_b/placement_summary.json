@@ -1,0 +1,360 @@
+{
+  "engine": "py_paprika",
+  "version": "0.2.0",
+  "top_cell": "double_tail_comparator",
+  "mode": "compact",
+  "cluster_mode": "fixed-pcell-tight",
+  "neighbor_completion": "od_break_dummy",
+  "channel_spacing_nm": 800,
+  "total_instances": 12,
+  "placed_instances": 12,
+  "symmetry_axis_x_nm": 3725,
+  "core_bbox_nm": [
+    2370,
+    1000,
+    5080,
+    9740
+  ],
+  "core_width_nm": 2710,
+  "core_height_nm": 8740,
+  "core_area_um2": 23.6854,
+  "total_area_with_ring_um2": 64.0185,
+  "hpwl_nm": 28125,
+  "hpwl_um": 28.125,
+  "weighted_hpwl_nm": 224902.55,
+  "pr_validation": {
+    "rule": "all pch must be grouped; nch may be ungrouped",
+    "pass": true,
+    "missing_pch": [],
+    "ungrouped_nch": [],
+    "pch_count": 5,
+    "nch_count": 7,
+    "grouped_count": 12
+  },
+  "sa_report": null,
+  "analytical_report": null,
+  "cpsat_report": null,
+  "compact_report": {
+    "initial_phi": 1.42703,
+    "best_phi": 0.865091,
+    "best_hpwl_nm": 28125,
+    "best_weighted_hpwl_nm": 224902.55,
+    "core_area_um2": 23.6854,
+    "estimated_ring_area_um2": 62.9356,
+    "max_d_env": 0.0,
+    "vertical_gate_pct": 100.0,
+    "total_dummies": 14,
+    "total_abutments": 5,
+    "row_channels_nm": [
+      140,
+      140,
+      340,
+      980,
+      140,
+      140
+    ],
+    "mu_final": {
+      "vinp:vinn": 1.0,
+      "voutp:voutn": 1.0,
+      "double_tail_comparator_net3:double_tail_comparator_net1": 1.0
+    },
+    "temperature_steps": 16,
+    "total_moves": 384,
+    "accepted_moves": 273
+  },
+  "chain_metadata": {
+    "row_count": 7,
+    "row_channels_nm": [
+      140,
+      140,
+      340,
+      980,
+      140,
+      140
+    ],
+    "rows": [
+      {
+        "polarity": "NMOS",
+        "slots": [
+          "DUM_N_1L",
+          "MT1",
+          "DUM_N_2R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1470
+        ]
+      },
+      {
+        "polarity": "NMOS",
+        "slots": [
+          "DUM_N_3L",
+          "M1",
+          "M2",
+          "DUM_N_4R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1060,
+          1370
+        ]
+      },
+      {
+        "polarity": "NMOS",
+        "slots": [
+          "DUM_N_5L",
+          "M7",
+          "M8",
+          "DUM_N_6R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1060,
+          1370
+        ]
+      },
+      {
+        "polarity": "NMOS",
+        "slots": [
+          "DUM_N_7L",
+          "M9",
+          "M10",
+          "DUM_N_8R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1060,
+          1370
+        ]
+      },
+      {
+        "polarity": "PMOS",
+        "slots": [
+          "DUM_P_9L",
+          "M3",
+          "M4",
+          "DUM_P_10R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1060,
+          1370
+        ]
+      },
+      {
+        "polarity": "PMOS",
+        "slots": [
+          "DUM_P_11L",
+          "M5",
+          "M6",
+          "DUM_P_12R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          false,
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1370,
+          1060,
+          1370
+        ]
+      },
+      {
+        "polarity": "PMOS",
+        "slots": [
+          "DUM_P_13L",
+          "MT2",
+          "DUM_P_14R"
+        ],
+        "slot_variants": {},
+        "abut_flags": [
+          true,
+          false
+        ],
+        "step_dx_nm": [
+          1060,
+          1470
+        ]
+      }
+    ],
+    "total_dummies": 14,
+    "total_abutments": 5,
+    "max_d_env": 0.0,
+    "vertical_gate_pct": 100.0
+  },
+  "post_placement": {
+    "nwell_count": 1,
+    "pickup_contacts": 18,
+    "latchup_max_tap_distance_nm": 2710.0,
+    "guard_ring_contacts": 114,
+    "total_post_polygons": 312
+  },
+  "verification": {
+    "total_instances": 12,
+    "placed_instances": 12,
+    "all_instances_on_mfg_grid": true,
+    "zero_device_overlaps": true,
+    "device_overlap_pairs": [],
+    "min_horizontal_channel_nm": 0,
+    "min_vertical_channel_nm": 340,
+    "symmetric_pairs_checked": 5,
+    "symmetric_pairs_passed": 5,
+    "all_sym_pairs_mirrored": true,
+    "max_sym_port_error_nm": 0,
+    "pair_audits": [
+      {
+        "left_inst": "M1",
+        "right_inst": "M2",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true,
+        "transform_type": "vertical_mirror"
+      },
+      {
+        "left_inst": "M3",
+        "right_inst": "M4",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true,
+        "transform_type": "vertical_mirror"
+      },
+      {
+        "left_inst": "M5",
+        "right_inst": "M6",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true,
+        "transform_type": "vertical_mirror"
+      },
+      {
+        "left_inst": "M7",
+        "right_inst": "M8",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true,
+        "transform_type": "vertical_mirror"
+      },
+      {
+        "left_inst": "M9",
+        "right_inst": "M10",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true,
+        "transform_type": "vertical_mirror"
+      }
+    ],
+    "well_separation_legal": true,
+    "pmos_od_enclosed_count": 55,
+    "pmos_od_unecovered_count": 0,
+    "nmos_od_in_nwell_count": 0,
+    "zero_pin_shorts_or_drc": true,
+    "inter_net_short_count": 0,
+    "metal_spacing_violation_count": 0,
+    "gp_gds_audit": {
+      "bytes": 45690,
+      "bytes_consumed": 45690,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 676,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 15,
+        "25": 37,
+        "26": 41,
+        "30": 130,
+        "31": 130,
+        "6": 130,
+        "17": 182,
+        "3": 11,
+        "131": 60
+      }
+    },
+    "pp_gds_audit": {
+      "bytes": 65658,
+      "bytes_consumed": 65658,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 988,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 15,
+        "25": 41,
+        "26": 42,
+        "30": 262,
+        "31": 181,
+        "6": 135,
+        "17": 182,
+        "3": 12,
+        "36": 2,
+        "55": 12,
+        "35": 2,
+        "34": 2,
+        "33": 2,
+        "32": 2,
+        "54": 24,
+        "53": 24,
+        "52": 24,
+        "51": 24,
+        "131": 60
+      }
+    },
+    "gp_polygons_match_db": true,
+    "nwell_pickup_legal": true,
+    "no_sb_mismatch_shorts": true,
+    "dummies_tied_legal": true,
+    "vertical_gates_only": true,
+    "d_env_zero_legal": true,
+    "max_d_env": 0.0,
+    "m6_via5_drc_legal": true
+  },
+  "artifacts": {
+    "gp_gds": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\double_tail_comparator.gp.gds",
+    "pp_gds": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\double_tail_comparator.pp.gds",
+    "gp_json": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\gp.json",
+    "pp_json": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\pp.json",
+    "db_size_information_json": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\db_size_information.json",
+    "llm_net_weights_json": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\llm_net_weights.json",
+    "lvs_sp": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_b\\double_tail_comparator.lvs.sp"
+  },
+  "runtime_sec": 8.3124
+}

@@ -1,0 +1,16 @@
+{
+  "symmetry_nets": [
+    [
+      "vinp",
+      "vinn"
+    ],
+    [
+      "voutp",
+      "voutn"
+    ],
+    [
+      "net3",
+      "net1"
+    ]
+  ]
+}

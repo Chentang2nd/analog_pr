@@ -1,0 +1,557 @@
+{
+  "top_cell": "double_tail_comparator",
+  "symmetry_axis_x": 2530,
+  "cluster_mode": "parametric",
+  "cluster_pcell_dir": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_a\\cluster_pcells",
+  "effective_cell_gds_dir": "F:\\analog_pr\\py_paprika\\artifacts\\n65_compact_mode_a\\cluster_pcells",
+  "abutment_pairs": [
+    [
+      "M1",
+      "M2"
+    ],
+    [
+      "M7",
+      "M9"
+    ],
+    [
+      "M9",
+      "M10"
+    ],
+    [
+      "M10",
+      "M8"
+    ],
+    [
+      "M5",
+      "M6"
+    ],
+    [
+      "M3",
+      "M4"
+    ]
+  ],
+  "pair_transforms": {
+    "M1:M2": {
+      "left_inst": "M1",
+      "right_inst": "M2",
+      "transform_type": "vertical_mirror",
+      "axis_x": 2530,
+      "axis_y": 0,
+      "dx": 530,
+      "dy": 0
+    },
+    "M3:M4": {
+      "left_inst": "M3",
+      "right_inst": "M4",
+      "transform_type": "vertical_mirror",
+      "axis_x": 2530,
+      "axis_y": 0,
+      "dx": 530,
+      "dy": 0
+    },
+    "M5:M6": {
+      "left_inst": "M5",
+      "right_inst": "M6",
+      "transform_type": "vertical_mirror",
+      "axis_x": 2530,
+      "axis_y": 0,
+      "dx": 530,
+      "dy": 0
+    },
+    "M7:M8": {
+      "left_inst": "M7",
+      "right_inst": "M8",
+      "transform_type": "vertical_mirror",
+      "axis_x": 2530,
+      "axis_y": 0,
+      "dx": 1590,
+      "dy": 0
+    },
+    "M9:M10": {
+      "left_inst": "M9",
+      "right_inst": "M10",
+      "transform_type": "vertical_mirror",
+      "axis_x": 2530,
+      "axis_y": 0,
+      "dx": 530,
+      "dy": 0
+    }
+  },
+  "net_weights": {
+    "VDD": {
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power"
+    },
+    "VSS": {
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground"
+    },
+    "clk": {
+      "w_c": 5.0,
+      "w_r": 8.5,
+      "is_aggressor": true,
+      "role": "clock_signal"
+    },
+    "clkb": {
+      "w_c": 4.5,
+      "w_r": 8.2,
+      "is_aggressor": true,
+      "role": "comp_clock_signal"
+    },
+    "double_tail_comparator_net0": {
+      "w_c": 5.5,
+      "w_r": 8.5,
+      "is_aggressor": false,
+      "role": "preamp_tail"
+    },
+    "double_tail_comparator_net1": {
+      "w_c": 9.2,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "preamp_di_node"
+    },
+    "double_tail_comparator_net2": {
+      "w_c": 5.5,
+      "w_r": 8.8,
+      "is_aggressor": false,
+      "role": "latch_tail"
+    },
+    "double_tail_comparator_net3": {
+      "w_c": 9.2,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "preamp_di_node"
+    },
+    "vinn": {
+      "w_c": 9.5,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "diff_input"
+    },
+    "vinp": {
+      "w_c": 9.5,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "diff_input"
+    },
+    "voutn": {
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_latch_out"
+    },
+    "voutp": {
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_latch_out"
+    }
+  },
+  "forced_shield_nets": [],
+  "double_tail_comparator": {
+    "M1": {
+      "x": 1795,
+      "y": 2100,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    "M10": {
+      "x": 2325,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    "M2": {
+      "x": 2325,
+      "y": 2100,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    "M3": {
+      "x": 1795,
+      "y": 6960,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    "M4": {
+      "x": 2325,
+      "y": 6960,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    "M5": {
+      "x": 1795,
+      "y": 4760,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    "M6": {
+      "x": 2325,
+      "y": 4760,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    "M7": {
+      "x": 1265,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    "M8": {
+      "x": 2855,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    "M9": {
+      "x": 1795,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    "MT1": {
+      "x": 2060,
+      "y": 1000,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    "MT2": {
+      "x": 2060,
+      "y": 5860,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    }
+  },
+  "cells": [
+    {
+      "idx": 1,
+      "inst_name": "M1",
+      "hier_name": "double_tail_comparator_M1",
+      "model_name": "nch",
+      "x": 1795,
+      "y": 2100,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 2,
+      "inst_name": "M10",
+      "hier_name": "double_tail_comparator_M10",
+      "model_name": "nch",
+      "x": 2325,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "idx": 3,
+      "inst_name": "M2",
+      "hier_name": "double_tail_comparator_M2",
+      "model_name": "nch",
+      "x": 2325,
+      "y": 2100,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "idx": 4,
+      "inst_name": "M3",
+      "hier_name": "double_tail_comparator_M3",
+      "model_name": "pch",
+      "x": 1795,
+      "y": 6960,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 5,
+      "inst_name": "M4",
+      "hier_name": "double_tail_comparator_M4",
+      "model_name": "pch",
+      "x": 2325,
+      "y": 6960,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    {
+      "idx": 6,
+      "inst_name": "M5",
+      "hier_name": "double_tail_comparator_M5",
+      "model_name": "pch",
+      "x": 1795,
+      "y": 4760,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 7,
+      "inst_name": "M6",
+      "hier_name": "double_tail_comparator_M6",
+      "model_name": "pch",
+      "x": 2325,
+      "y": 4760,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    {
+      "idx": 8,
+      "inst_name": "M7",
+      "hier_name": "double_tail_comparator_M7",
+      "model_name": "nch",
+      "x": 1265,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 9,
+      "inst_name": "M8",
+      "hier_name": "double_tail_comparator_M8",
+      "model_name": "nch",
+      "x": 2855,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "idx": 10,
+      "inst_name": "M9",
+      "hier_name": "double_tail_comparator_M9",
+      "model_name": "nch",
+      "x": 1795,
+      "y": 3200,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 11,
+      "inst_name": "MT1",
+      "hier_name": "double_tail_comparator_MT1",
+      "model_name": "nch",
+      "x": 2060,
+      "y": 1000,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "idx": 12,
+      "inst_name": "MT2",
+      "hier_name": "double_tail_comparator_MT2",
+      "model_name": "pch",
+      "x": 2060,
+      "y": 5860,
+      "width": 940,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    }
+  ],
+  "dummy_instances": [
+    {
+      "name": "DUM_N_1L",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 1795,
+      "y": 1000,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "name": "DUM_N_2R",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 2590,
+      "y": 1000,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_N_3L",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 1220,
+      "y": 2100,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "name": "DUM_N_4R",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 3165,
+      "y": 2100,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_N_5L",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 1000,
+      "y": 3200,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 0
+    },
+    {
+      "name": "DUM_N_6R",
+      "model_name": "nch",
+      "polarity": "NMOS",
+      "tie_net": "VSS",
+      "role": "chain_end_dummy",
+      "x": 3385,
+      "y": 3200,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 0,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_P_7L",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 1220,
+      "y": 4760,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_P_8R",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 3165,
+      "y": 4760,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    {
+      "name": "DUM_P_9L",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 1795,
+      "y": 5860,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_P_10R",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 2590,
+      "y": 5860,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    },
+    {
+      "name": "DUM_P_11L",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 1530,
+      "y": 6960,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1
+    },
+    {
+      "name": "DUM_P_12R",
+      "model_name": "pch",
+      "polarity": "PMOS",
+      "tie_net": "VDD",
+      "role": "chain_end_dummy",
+      "x": 2855,
+      "y": 6960,
+      "width": 675,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0
+    }
+  ]
+}

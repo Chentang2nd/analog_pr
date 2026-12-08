@@ -1,0 +1,124 @@
+{
+  "top_cell": "double_tail_comparator",
+  "symmetry_axis_x": 4160,
+  "core_bbox_nm": [
+    1000,
+    1000,
+    7320,
+    8660
+  ],
+  "core_width_nm": 6320,
+  "core_height_nm": 7660,
+  "core_area_um2": 48.4112,
+  "hpwl_nm": 41505,
+  "instances": {
+    "M1": {
+      "x": 1220,
+      "y": 1670,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1,
+      "model": "nch"
+    },
+    "M10": {
+      "x": 6340,
+      "y": 3450,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 270,
+      "mirror_flag": 0,
+      "model": "nch"
+    },
+    "M2": {
+      "x": 5450,
+      "y": 1670,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0,
+      "model": "nch"
+    },
+    "M3": {
+      "x": 1220,
+      "y": 5900,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1,
+      "model": "pch"
+    },
+    "M4": {
+      "x": 5450,
+      "y": 5900,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0,
+      "model": "pch"
+    },
+    "M5": {
+      "x": 1220,
+      "y": 7680,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 1,
+      "model": "pch"
+    },
+    "M6": {
+      "x": 5450,
+      "y": 7680,
+      "width": 1650,
+      "height": 980,
+      "rotate_time": 180,
+      "mirror_flag": 0,
+      "model": "pch"
+    },
+    "M7": {
+      "x": 2780,
+      "y": 3450,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 270,
+      "mirror_flag": 0,
+      "model": "nch"
+    },
+    "M8": {
+      "x": 4560,
+      "y": 3450,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 90,
+      "mirror_flag": 1,
+      "model": "nch"
+    },
+    "M9": {
+      "x": 1000,
+      "y": 3450,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 90,
+      "mirror_flag": 1,
+      "model": "nch"
+    },
+    "MT1": {
+      "x": 3670,
+      "y": 1000,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 90,
+      "mirror_flag": 1,
+      "model": "nch"
+    },
+    "MT2": {
+      "x": 3670,
+      "y": 7010,
+      "width": 980,
+      "height": 1650,
+      "rotate_time": 270,
+      "mirror_flag": 0,
+      "model": "pch"
+    }
+  }
+}

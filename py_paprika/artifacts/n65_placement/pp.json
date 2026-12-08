@@ -1,0 +1,37 @@
+{
+  "top_cell": "double_tail_comparator",
+  "nwell_boxes_nm": [
+    [
+      1220,
+      6120,
+      7100,
+      8660
+    ]
+  ],
+  "guard_ring_inner_bbox_nm": [
+    -1000,
+    -1000,
+    9400,
+    10800
+  ],
+  "guard_ring_outer_bbox_nm": [
+    -1400,
+    -1400,
+    9800,
+    11200
+  ],
+  "guard_ring_contact_count": 166,
+  "vdd_stripe_bbox_nm": [
+    -1400,
+    12200,
+    9800,
+    14000
+  ],
+  "vss_stripe_bbox_nm": [
+    -1400,
+    -4200,
+    9800,
+    -2400
+  ],
+  "total_post_polygons": 181
+}

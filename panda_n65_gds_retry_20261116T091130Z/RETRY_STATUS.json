@@ -1,0 +1,31 @@
+{
+  "directory": "/content/panda_route_retry_20261116T091130Z",
+  "elapsed_seconds": 240.03,
+  "launcher_returncode": 0,
+  "timed_out": false,
+  "successful_nets": [
+    "VDD",
+    "clk"
+  ],
+  "failed_nets": [
+    "VSS",
+    "double_tail_comparator_net0",
+    "double_tail_comparator_net1",
+    "double_tail_comparator_net2",
+    "double_tail_comparator_net3",
+    "voutn",
+    "voutp"
+  ],
+  "cost_limit_events": 1,
+  "physical_qualification": "NOT_PASSED: known VIA5 limitation; no independent DRC/LVS",
+  "config_unchanged": true,
+  "artifacts": {
+    "routing_result/double_tail_comparator.pp.gds": 41870,
+    "routing_result/double_tail_comparator.route_wires.json": 549083042,
+    "routing_result/gp.json": 532,
+    "routing_result/double_tail_comparator.gp.gds": 20110,
+    "routing_result/double_tail_comparator.route_wires.gds": 206690354,
+    "routing_result/pp.json": 1268,
+    "routing_result/double_tail_comparator.route.gds": 206710322
+  }
+}

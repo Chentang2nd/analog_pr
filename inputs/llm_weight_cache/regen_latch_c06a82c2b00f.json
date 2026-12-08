@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "top_cell": "regen_latch",
+    "cache_key": "c06a82c2b00f",
+    "source": "cli:agy",
+    "cli_used": "agy",
+    "llm_cli_requested": "agy",
+    "sym_net_pairs": [
+      [
+        "qp",
+        "qn"
+      ]
+    ],
+    "errors": [],
+    "created_utc": "2026-12-08T10:59:04.846173+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "en": {
+      "net_name": "en",
+      "w_c": 5.0,
+      "w_r": 7.5,
+      "is_aggressor": true,
+      "role": "clock_enable",
+      "reason": "控制尾电流管MNT的脉冲使能/时钟信号，快速边沿易向敏感再生节点qp/qn注入容性耦合噪声，标记为aggressor；走线RC延时影响锁存触发边沿陡峭度与时序偏斜。"
+    },
+    "qn": {
+      "net_name": "qn",
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_output_n",
+      "reason": "再生交叉耦合锁存负端节点，寄生电容与失配直接劣化再生时间常数并引入动态失调，w_c极高；锁存放电与输出驱动走线电阻影响再生斜率与对称性，w_r亦高，且与qp严格匹配。"
+    },
+    "qp": {
+      "net_name": "qp",
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_output_p",
+      "reason": "再生交叉耦合锁存正端节点，寄生电容与失配直接劣化再生时间常数并引入动态失调，w_c极高；锁存放电与输出驱动走线电阻影响再生斜率与对称性，w_r亦高，且与qn严格匹配。"
+    },
+    "tail": {
+      "net_name": "tail",
+      "w_c": 6.5,
+      "w_r": 8.8,
+      "is_aggressor": false,
+      "role": "tail_source",
+      "reason": "NMOS交叉耦合对共源尾电流节点，承载瞬态再生总放电电流，寄生电阻引起源极负反馈压降并拖慢锁存速度，故w_r很高；节点电容影响使能开启瞬态放电建立与回踢耦合，w_c中等偏高。"
+    }
+  }
+}

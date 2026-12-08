@@ -1,0 +1,14 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+*.egg-info/
+**/*.egg-info/
+.env
+*.tmp
+*.bak
+panda_n65_gds_retry_20261116T091130Z/*.route.gds
+panda_n65_gds_retry_20261116T091130Z/*.route_wires.gds

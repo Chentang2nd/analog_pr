@@ -1,0 +1,2976 @@
+{
+  "top_cell": "double_tail_comparator",
+  "nwell_boxes_nm": [
+    [
+      1000,
+      6740,
+      6450,
+      10130
+    ]
+  ],
+  "nwell_pickup_boxes_nm": [
+    [
+      1220,
+      9770,
+      6230,
+      9970
+    ]
+  ],
+  "pickup_contact_count": 18,
+  "latchup_max_tap_distance_nm": 2710.0,
+  "guard_ring_inner_bbox_nm": [
+    780,
+    780,
+    6670,
+    10350
+  ],
+  "guard_ring_outer_bbox_nm": [
+    540,
+    540,
+    6910,
+    10590
+  ],
+  "guard_ring_contact_count": 114,
+  "vdd_stripe_bbox_nm": [
+    540,
+    9610,
+    6910,
+    10130
+  ],
+  "vss_stripe_bbox_nm": [
+    540,
+    400,
+    6910,
+    920
+  ],
+  "total_post_polygons": 312,
+  "tagged_post_metals": [
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "nwell_pickup",
+      "bbox": [
+        1220,
+        9750,
+        6230,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "guard_ring",
+      "bbox": [
+        540,
+        540,
+        6910,
+        780
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "guard_ring",
+      "bbox": [
+        540,
+        10350,
+        6910,
+        10590
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "guard_ring",
+      "bbox": [
+        540,
+        540,
+        780,
+        10590
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "guard_ring",
+      "bbox": [
+        6670,
+        540,
+        6910,
+        10590
+      ]
+    },
+    {
+      "layer": "M6",
+      "gds_layer": 36,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_stripe",
+      "bbox": [
+        540,
+        400,
+        6910,
+        920
+      ]
+    },
+    {
+      "layer": "M5",
+      "gds_layer": 35,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_pad",
+      "bbox": [
+        705,
+        400,
+        6745,
+        920
+      ]
+    },
+    {
+      "layer": "M4",
+      "gds_layer": 34,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_pad",
+      "bbox": [
+        705,
+        540,
+        6745,
+        780
+      ]
+    },
+    {
+      "layer": "M3",
+      "gds_layer": 33,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_pad",
+      "bbox": [
+        705,
+        540,
+        6745,
+        780
+      ]
+    },
+    {
+      "layer": "M2",
+      "gds_layer": 32,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_pad",
+      "bbox": [
+        705,
+        540,
+        6745,
+        780
+      ]
+    },
+    {
+      "layer": "M6",
+      "gds_layer": 36,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_stripe",
+      "bbox": [
+        540,
+        9610,
+        6910,
+        10130
+      ]
+    },
+    {
+      "layer": "M5",
+      "gds_layer": 35,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_pad",
+      "bbox": [
+        1625,
+        9610,
+        5825,
+        10130
+      ]
+    },
+    {
+      "layer": "M4",
+      "gds_layer": 34,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_pad",
+      "bbox": [
+        1625,
+        9750,
+        5825,
+        9990
+      ]
+    },
+    {
+      "layer": "M3",
+      "gds_layer": 33,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_pad",
+      "bbox": [
+        1625,
+        9750,
+        5825,
+        9990
+      ]
+    },
+    {
+      "layer": "M2",
+      "gds_layer": 32,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_pad",
+      "bbox": [
+        1625,
+        9750,
+        5825,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        2260,
+        1330,
+        2350,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1730,
+        1330,
+        1820,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1995,
+        1330,
+        2085,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1875,
+        1690,
+        2205,
+        1780
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1730,
+        1395,
+        2350,
+        1485
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1995,
+        1395,
+        2085,
+        1780
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        2260,
+        540,
+        2350,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5100,
+        1330,
+        5190,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5630,
+        1330,
+        5720,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5365,
+        1330,
+        5455,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5245,
+        1690,
+        5575,
+        1780
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5100,
+        1395,
+        5720,
+        1485
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5365,
+        1395,
+        5455,
+        1780
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5100,
+        540,
+        5190,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1780,
+        2450,
+        1870,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1250,
+        2450,
+        1340,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1515,
+        2450,
+        1605,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1395,
+        2810,
+        1725,
+        2900
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1250,
+        2515,
+        1870,
+        2605
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1515,
+        2515,
+        1605,
+        2900
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1780,
+        540,
+        1870,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5580,
+        2450,
+        5670,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        6110,
+        2450,
+        6200,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5845,
+        2450,
+        5935,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5725,
+        2810,
+        6055,
+        2900
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        2515,
+        6200,
+        2605
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5845,
+        2515,
+        5935,
+        2900
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        540,
+        5670,
+        2670
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1780,
+        3570,
+        1870,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1250,
+        3570,
+        1340,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1515,
+        3570,
+        1605,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1395,
+        3930,
+        1725,
+        4020
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1250,
+        3635,
+        1870,
+        3725
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1515,
+        3635,
+        1605,
+        4020
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1780,
+        540,
+        1870,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5580,
+        3570,
+        5670,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        6110,
+        3570,
+        6200,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5845,
+        3570,
+        5935,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5725,
+        3930,
+        6055,
+        4020
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        3635,
+        6200,
+        3725
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5845,
+        3635,
+        5935,
+        4020
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        540,
+        5670,
+        3790
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1780,
+        4890,
+        1870,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1250,
+        4890,
+        1340,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1515,
+        4890,
+        1605,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        1395,
+        5250,
+        1725,
+        5340
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1250,
+        4955,
+        1870,
+        5045
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1515,
+        4955,
+        1605,
+        5340
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        1780,
+        540,
+        1870,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5580,
+        4890,
+        5670,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        6110,
+        4890,
+        6200,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5845,
+        4890,
+        5935,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_body",
+      "bbox": [
+        5725,
+        5250,
+        6055,
+        5340
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        4955,
+        6200,
+        5045
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5845,
+        4955,
+        5935,
+        5340
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "nmos_dummy_tie",
+      "bbox": [
+        5580,
+        540,
+        5670,
+        5110
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1780,
+        6950,
+        1870,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1250,
+        6950,
+        1340,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1515,
+        6950,
+        1605,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1395,
+        6720,
+        1725,
+        6810
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1250,
+        7015,
+        1870,
+        7105
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1515,
+        6720,
+        1605,
+        7105
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1780,
+        7170,
+        1870,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5580,
+        6950,
+        5670,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        6110,
+        6950,
+        6200,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5845,
+        6950,
+        5935,
+        7170
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5725,
+        6720,
+        6055,
+        6810
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5580,
+        7015,
+        6200,
+        7105
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5845,
+        6720,
+        5935,
+        7105
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5580,
+        7170,
+        5670,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1780,
+        8070,
+        1870,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1250,
+        8070,
+        1340,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1515,
+        8070,
+        1605,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        1395,
+        7840,
+        1725,
+        7930
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1250,
+        8135,
+        1870,
+        8225
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1515,
+        7840,
+        1605,
+        8225
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        1780,
+        8290,
+        1870,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5580,
+        8070,
+        5670,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        6110,
+        8070,
+        6200,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5845,
+        8070,
+        5935,
+        8290
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        5725,
+        7840,
+        6055,
+        7930
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5580,
+        8135,
+        6200,
+        8225
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5845,
+        7840,
+        5935,
+        8225
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        5580,
+        8290,
+        5670,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        2415,
+        9190,
+        2505,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        2945,
+        9190,
+        3035,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        2680,
+        9190,
+        2770,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        2560,
+        8960,
+        2890,
+        9050
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        2415,
+        9255,
+        3035,
+        9345
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        2680,
+        8960,
+        2770,
+        9345
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        2415,
+        9410,
+        2505,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        4945,
+        9190,
+        5035,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        4415,
+        9190,
+        4505,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        4680,
+        9190,
+        4770,
+        9410
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_body",
+      "bbox": [
+        4560,
+        8960,
+        4890,
+        9050
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        4415,
+        9255,
+        5035,
+        9345
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        4680,
+        8960,
+        4770,
+        9345
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "pmos_dummy_tie",
+      "bbox": [
+        4945,
+        9410,
+        5035,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "source_bulk_tie",
+      "bbox": [
+        3630,
+        540,
+        3720,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "source_bulk_tie",
+      "bbox": [
+        4160,
+        540,
+        4250,
+        1550
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "source_bulk_tie",
+      "bbox": [
+        3475,
+        9190,
+        3565,
+        9990
+      ]
+    },
+    {
+      "layer": "M1",
+      "gds_layer": 31,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "source_bulk_tie",
+      "bbox": [
+        2945,
+        9190,
+        3035,
+        9990
+      ]
+    }
+  ],
+  "tagged_post_vias": [
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        785,
+        480,
+        1145,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1705,
+        480,
+        2065,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2625,
+        480,
+        2985,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3545,
+        480,
+        3905,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4465,
+        480,
+        4825,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5385,
+        480,
+        5745,
+        840
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6305,
+        480,
+        6665,
+        840
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        795,
+        610,
+        895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1035,
+        610,
+        1135,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        610,
+        1815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        610,
+        2055,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        610,
+        2735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        610,
+        2975,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        610,
+        3655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        610,
+        3895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        610,
+        4575,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        610,
+        4815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        610,
+        5495,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        610,
+        5735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6315,
+        610,
+        6415,
+        710
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6555,
+        610,
+        6655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        795,
+        610,
+        895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1035,
+        610,
+        1135,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        610,
+        1815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        610,
+        2055,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        610,
+        2735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        610,
+        2975,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        610,
+        3655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        610,
+        3895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        610,
+        4575,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        610,
+        4815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        610,
+        5495,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        610,
+        5735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6315,
+        610,
+        6415,
+        710
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6555,
+        610,
+        6655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        795,
+        610,
+        895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1035,
+        610,
+        1135,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        610,
+        1815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        610,
+        2055,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        610,
+        2735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        610,
+        2975,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        610,
+        3655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        610,
+        3895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        610,
+        4575,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        610,
+        4815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        610,
+        5495,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        610,
+        5735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6315,
+        610,
+        6415,
+        710
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6555,
+        610,
+        6655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        795,
+        610,
+        895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1035,
+        610,
+        1135,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        610,
+        1815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        610,
+        2055,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        610,
+        2735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        610,
+        2975,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        610,
+        3655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        610,
+        3895,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        610,
+        4575,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        610,
+        4815,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        610,
+        5495,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        610,
+        5735,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6315,
+        610,
+        6415,
+        710
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VSS",
+      "role": "power_via_cut",
+      "bbox": [
+        6555,
+        610,
+        6655,
+        710
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1705,
+        9690,
+        2065,
+        10050
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2625,
+        9690,
+        2985,
+        10050
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3545,
+        9690,
+        3905,
+        10050
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4465,
+        9690,
+        4825,
+        10050
+      ]
+    },
+    {
+      "layer": "VIA5",
+      "gds_layer": 55,
+      "datatype": 40,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5385,
+        9690,
+        5745,
+        10050
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        9820,
+        1815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        9820,
+        2055,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        9820,
+        2735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        9820,
+        2975,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        9820,
+        3655,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        9820,
+        3895,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        9820,
+        4575,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        9820,
+        4815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        9820,
+        5495,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA4",
+      "gds_layer": 54,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        9820,
+        5735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        9820,
+        1815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        9820,
+        2055,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        9820,
+        2735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        9820,
+        2975,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        9820,
+        3655,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        9820,
+        3895,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        9820,
+        4575,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        9820,
+        4815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        9820,
+        5495,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA3",
+      "gds_layer": 53,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        9820,
+        5735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        9820,
+        1815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        9820,
+        2055,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        9820,
+        2735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        9820,
+        2975,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        9820,
+        3655,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        9820,
+        3895,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        9820,
+        4575,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        9820,
+        4815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        9820,
+        5495,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA2",
+      "gds_layer": 52,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        9820,
+        5735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1715,
+        9820,
+        1815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        1955,
+        9820,
+        2055,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2635,
+        9820,
+        2735,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        2875,
+        9820,
+        2975,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3555,
+        9820,
+        3655,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        3795,
+        9820,
+        3895,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4475,
+        9820,
+        4575,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        4715,
+        9820,
+        4815,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5395,
+        9820,
+        5495,
+        9920
+      ]
+    },
+    {
+      "layer": "VIA1",
+      "gds_layer": 51,
+      "datatype": 0,
+      "net": "VDD",
+      "role": "power_via_cut",
+      "bbox": [
+        5635,
+        9820,
+        5735,
+        9920
+      ]
+    }
+  ]
+}

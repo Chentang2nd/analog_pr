@@ -1,0 +1,42 @@
+{
+  "source_techfile_sha256": "baa559f45acbf330fb98b9816732a01421e5a245f2eb99bab2f48fa22fe958a3",
+  "source_mapfile_sha256": "538878797bbc3b1d1b2b45ed766f4434925ce3c2214d138301bc2b2d5f8bc2d9",
+  "source_stack": "1p6m_4X1Z0U",
+  "routed_subset": "M1-M6/VIA1-VIA5 diagnostic full stack",
+  "units": "lef physical scalar widths/spacings in um; GDS integer coordinates and allconfig routing settings in nm. unit_r/unit_n unchanged.",
+  "rules": {
+    "grid": "techfile mfgGrid 0.005um",
+    "nw_od": "NW.EN.1 NW.EN.2 0.16um, field interpretation still needs native qualification",
+    "np_od": "NP.EX.2 PP.EX.2 0.02um, field interpretation still needs native qualification",
+    "od_w": "OD.W.1 0.08um",
+    "w_via": "VIAx.W.1 0.10um",
+    "sp_via": "VIAx.S.2 max array spacing 0.14um",
+    "en_via": "Mx.EN.2R 0.07um conservative both sides",
+    "metal_spacing": "1.5um maximum listed width/parallel table value, intentionally conservative; conditional EOL/minarea rules not expressible in current scalar schema",
+    "widths": "foundry minWidth entries; PO65nm nominal device gate length, requires PDK conditional gate rules"
+  },
+  "unrepresented": [
+    "minimum area",
+    "end-of-line",
+    "density",
+    "notches",
+    "multi-via redundancy",
+    "conditional implant/well and gate rules"
+  ],
+  "qualification": "ALGORITHM DIAGNOSTIC ONLY: global100nm cuts do not satisfy VIA5 required360nm, mixed-stack adapter is NOT signoff-valid",
+  "scale_evidence": {
+    "binary": "original PANDA routing",
+    "comp_power_stripe": "f457e Dict.find at HierDB+0x190 = dr.min_w_rules[M1]; f4583 x1000; f458b x20. Physical input90 would produce1800000nm; .09 produces1800nm.",
+    "comp_ckt_gr": "f2be1 dr.np_od at HierDB+0x280 x1000; f30f1 min_w_rules[M1] x1000",
+    "mandatory_layer": "f4756 rodata18547d M6 then layer_map.find f4774; independent of rlayer_max",
+    "via_generation": "ViaSelector::generate_viabox b6618 configpointer; fixed offsets0x90 width,0x8c spacing,0x94 enclosure; no per-layer cut selection in this function",
+    "boundary_warning": "Prior parser-only tests proved coordinates but not postplacement rule units; earlier nm-for-all-rule-fields claim was incomplete and is superseded here."
+  },
+  "mixed_stack_blocker": {
+    "required_VIA1_to4_cut_um": 0.1,
+    "required_VIA5_cut_um": 0.36,
+    "required_VIA5_enclosure_um": 0.08,
+    "global_w_via_um": 0.1,
+    "status": "INVALID VIA5 CUT GEOMETRY for foundry signoff; need source/per-layer via support before valid full-stack routing"
+  }
+}

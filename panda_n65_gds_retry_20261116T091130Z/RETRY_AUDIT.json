@@ -1,0 +1,162 @@
+{
+  "original": {
+    "attempted": [
+      "VDD",
+      "VSS",
+      "clk",
+      "double_tail_comparator_net0",
+      "double_tail_comparator_net1",
+      "double_tail_comparator_net2",
+      "double_tail_comparator_net3",
+      "voutn",
+      "voutp"
+    ],
+    "success": [
+      "VDD",
+      "clk"
+    ],
+    "failed": [
+      "VSS",
+      "double_tail_comparator_net0",
+      "double_tail_comparator_net1",
+      "double_tail_comparator_net2",
+      "double_tail_comparator_net3",
+      "voutn",
+      "voutp"
+    ]
+  },
+  "retry": {
+    "attempted": [
+      "VDD",
+      "VSS",
+      "clk",
+      "double_tail_comparator_net0",
+      "double_tail_comparator_net1",
+      "double_tail_comparator_net2",
+      "double_tail_comparator_net3",
+      "voutn",
+      "voutp"
+    ],
+    "success": [
+      "VDD",
+      "clk"
+    ],
+    "failed": [
+      "VSS",
+      "double_tail_comparator_net0",
+      "double_tail_comparator_net1",
+      "double_tail_comparator_net2",
+      "double_tail_comparator_net3",
+      "voutn",
+      "voutp"
+    ]
+  },
+  "unchanged_inputs": {
+    "allconfig.json": true,
+    "lef.json": true,
+    "placement_result/db_size_information.json": true,
+    "placement_result/double_tail_comparator.gp.gds": true
+  },
+  "active_native_routing": [],
+  "native_finish_ms": [
+    "175588"
+  ],
+  "gds_record_audit": {
+    "double_tail_comparator.gp.gds": {
+      "bytes": 20110,
+      "bytes_consumed": 20110,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 312,
+      "path_count": 0,
+      "text_count": 0,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 17,
+        "26": 19,
+        "30": 60,
+        "31": 60,
+        "6": 60,
+        "17": 84,
+        "3": 5
+      }
+    },
+    "double_tail_comparator.pp.gds": {
+      "bytes": 41870,
+      "bytes_consumed": 41870,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 652,
+      "path_count": 0,
+      "text_count": 0,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 33,
+        "26": 19,
+        "30": 326,
+        "31": 100,
+        "6": 76,
+        "17": 84,
+        "3": 5,
+        "36": 2
+      }
+    },
+    "double_tail_comparator.route.gds": {
+      "bytes": 206710322,
+      "bytes_consumed": 206710322,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 3229839,
+      "path_count": 0,
+      "text_count": 8,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 33,
+        "26": 19,
+        "30": 326,
+        "31": 198,
+        "6": 76,
+        "17": 84,
+        "3": 5,
+        "36": 54,
+        "32": 144,
+        "33": 81,
+        "34": 56,
+        "35": 48,
+        "52": 651406,
+        "53": 623084,
+        "54": 623084,
+        "55": 623084,
+        "51": 708050,
+        "131": 8
+      }
+    },
+    "double_tail_comparator.route_wires.gds": {
+      "bytes": 206690354,
+      "bytes_consumed": 206690354,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 3229527,
+      "path_count": 0,
+      "text_count": 8,
+      "layer_record_counts": {
+        "36": 54,
+        "25": 16,
+        "6": 16,
+        "30": 266,
+        "31": 138,
+        "32": 144,
+        "33": 81,
+        "34": 56,
+        "35": 48,
+        "52": 651406,
+        "53": 623084,
+        "54": 623084,
+        "55": 623084,
+        "51": 708050,
+        "131": 8
+      }
+    }
+  },
+  "qualification": "Record structure checks only; no connectivity, DRC or LVS validation"
+}

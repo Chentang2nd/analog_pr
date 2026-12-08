@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "top_cell": "ring_osc3",
+    "cache_key": "a2c40930e353",
+    "source": "cli:agy",
+    "cli_used": "agy",
+    "llm_cli_requested": "agy",
+    "sym_net_pairs": [],
+    "errors": [],
+    "created_utc": "2026-12-08T10:59:16.994542+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "n0": {
+      "net_name": "n0",
+      "w_c": 9.5,
+      "w_r": 7.5,
+      "is_aggressor": true,
+      "role": "osc_stage_node",
+      "reason": "三级环形振荡器级间反相节点（第3级输出/第1级输入），寄生电容直接决定振荡频率与相位噪声，互连电阻影响充放电延迟与三相对称性，满摆幅高速翻转具强耦合干扰"
+    },
+    "n1": {
+      "net_name": "n1",
+      "w_c": 9.5,
+      "w_r": 7.5,
+      "is_aggressor": true,
+      "role": "osc_stage_node",
+      "reason": "三级环形振荡器级间反相节点（第1级输出/第2级输入），寄生电容直接决定振荡频率与相位噪声，互连电阻影响充放电延迟与三相对称性，满摆幅高速翻转具强耦合干扰"
+    },
+    "n2": {
+      "net_name": "n2",
+      "w_c": 9.5,
+      "w_r": 7.5,
+      "is_aggressor": true,
+      "role": "osc_stage_node",
+      "reason": "三级环形振荡器级间反相节点（第2级输出/第3级输入），寄生电容直接决定振荡频率与相位噪声，互连电阻影响充放电延迟与三相对称性，满摆幅高速翻转具强耦合干扰"
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "ok": true,
+  "devices": [
+    {
+      "instance": "M1",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "M10",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "M2",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "M3",
+      "model": "pch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "89d90ddfeb05e09d1afe495ab124c1f1c7266e9cc01bb6ecf2b82da76025f06b"
+    },
+    {
+      "instance": "M4",
+      "model": "pch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "89d90ddfeb05e09d1afe495ab124c1f1c7266e9cc01bb6ecf2b82da76025f06b"
+    },
+    {
+      "instance": "M5",
+      "model": "pch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "89d90ddfeb05e09d1afe495ab124c1f1c7266e9cc01bb6ecf2b82da76025f06b"
+    },
+    {
+      "instance": "M6",
+      "model": "pch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "89d90ddfeb05e09d1afe495ab124c1f1c7266e9cc01bb6ecf2b82da76025f06b"
+    },
+    {
+      "instance": "M7",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "M8",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "M9",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "MT1",
+      "model": "nch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "0c9e2d3b7a46cdd6c7d64927d220ce49109a8b639c4f5b2cc7457cdb34b3d2ba"
+    },
+    {
+      "instance": "MT2",
+      "model": "pch",
+      "pins": {
+        "D": [
+          0.165,
+          0.1
+        ],
+        "G": [
+          0.165,
+          0.395
+        ],
+        "S": [
+          -0.1,
+          0.1
+        ],
+        "S2": [
+          0.43,
+          0.1
+        ],
+        "B": [
+          -0.57,
+          0.1
+        ]
+      },
+      "polygon_count": 26,
+      "precision_m": 1e-09,
+      "source_sha256": "89d90ddfeb05e09d1afe495ab124c1f1c7266e9cc01bb6ecf2b82da76025f06b"
+    }
+  ],
+  "scope": "DBU, flatness and all 60 source/drain/gate/bulk label-to-M1 bindings only; not native parser or DRC/LVS"
+}

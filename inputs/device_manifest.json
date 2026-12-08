@@ -1,0 +1,283 @@
+{
+  "status": "target_parameters_updated_not_full_layout_verified",
+  "devices": [
+    {
+      "source_instance": "XM1",
+      "instance": "M1",
+      "model": "nch",
+      "ports": {
+        "D": "net3",
+        "G": "vinp",
+        "S": "net0",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM10",
+      "instance": "M10",
+      "model": "nch",
+      "ports": {
+        "D": "voutn",
+        "G": "net1",
+        "S": "VSS",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM2",
+      "instance": "M2",
+      "model": "nch",
+      "ports": {
+        "D": "net1",
+        "G": "vinn",
+        "S": "net0",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM3",
+      "instance": "M3",
+      "model": "pch",
+      "ports": {
+        "D": "net3",
+        "G": "clk",
+        "S": "VDD",
+        "B": "VDD"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM4",
+      "instance": "M4",
+      "model": "pch",
+      "ports": {
+        "D": "net1",
+        "G": "clk",
+        "S": "VDD",
+        "B": "VDD"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM5",
+      "instance": "M5",
+      "model": "pch",
+      "ports": {
+        "D": "voutp",
+        "G": "voutn",
+        "S": "net2",
+        "B": "VDD"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM6",
+      "instance": "M6",
+      "model": "pch",
+      "ports": {
+        "D": "voutn",
+        "G": "voutp",
+        "S": "net2",
+        "B": "VDD"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM7",
+      "instance": "M7",
+      "model": "nch",
+      "ports": {
+        "D": "voutp",
+        "G": "voutn",
+        "S": "VSS",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM8",
+      "instance": "M8",
+      "model": "nch",
+      "ports": {
+        "D": "voutn",
+        "G": "voutp",
+        "S": "VSS",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XM9",
+      "instance": "M9",
+      "model": "nch",
+      "ports": {
+        "D": "voutp",
+        "G": "net3",
+        "S": "VSS",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XMT1",
+      "instance": "MT1",
+      "model": "nch",
+      "ports": {
+        "D": "net0",
+        "G": "clk",
+        "S": "VSS",
+        "B": "VSS"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    },
+    {
+      "source_instance": "XMT2",
+      "instance": "MT2",
+      "model": "pch",
+      "ports": {
+        "D": "net2",
+        "G": "clkb",
+        "S": "VDD",
+        "B": "VDD"
+      },
+      "length_nm": 65,
+      "finger_width_nm": 200,
+      "fingers": 2,
+      "m": 1,
+      "total_width_nm": 400,
+      "pcell_parameters": {
+        "l": "65n",
+        "w": "200n",
+        "wf": "400n",
+        "fingers": "2",
+        "simM": "1"
+      }
+    }
+  ],
+  "voltage": "not_confirmed",
+  "note": "wf is total width across two fingers; no physical m replication required for m1; simulator nf mapping needs netlister validation"
+}

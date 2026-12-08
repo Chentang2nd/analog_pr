@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "top_cell": "ota5t",
+    "cache_key": "e9170fd5a571",
+    "source": "cli:agy",
+    "cli_used": "agy",
+    "llm_cli_requested": "agy",
+    "sym_net_pairs": [
+      [
+        "inp",
+        "inn"
+      ],
+      [
+        "n_mir",
+        "vout"
+      ]
+    ],
+    "errors": [],
+    "created_utc": "2026-12-08T10:58:50.770429+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "inn": {
+      "net_name": "inn",
+      "w_c": 9.5,
+      "w_r": 6.0,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "差分对反相栅极输入，寄生电容与失配直接劣化输入带宽、CMRR与失调，需与inp严格对称匹配。"
+    },
+    "inp": {
+      "net_name": "inp",
+      "w_c": 9.5,
+      "w_r": 6.0,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "差分对正相栅极输入，寄生电容与失配直接劣化输入带宽、CMRR与失调，需与inn严格对称匹配。"
+    },
+    "n_mir": {
+      "net_name": "n_mir",
+      "w_c": 8.5,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "current_mirror_output_pair",
+      "reason": "有源电流镜二极管连接与栅极节点，决定镜像极点频率且与vout构成对称网对，需高电容敏感度与对称走线权重。"
+    },
+    "n_tail": {
+      "net_name": "n_tail",
+      "w_c": 6.5,
+      "w_r": 8.5,
+      "is_aggressor": false,
+      "role": "diff_tail",
+      "reason": "差分对共源尾电流汇合节点，承载全尾电流且不对称串联电阻会引入输入失调，寄生电容则恶化高频CMRR。"
+    },
+    "vbias": {
+      "net_name": "vbias",
+      "w_c": 2.0,
+      "w_r": 2.5,
+      "is_aggressor": false,
+      "role": "dc_bias",
+      "reason": "尾电流源M5的静态高阻MOS栅极直流偏置线，无稳态直流电流且非高速翻转干扰源，对RC寄生敏感度低。"
+    },
+    "vout": {
+      "net_name": "vout",
+      "w_c": 8.5,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "high_gain_output",
+      "reason": "五管OTA高阻抗单端输出节点，寄生电容直接限制主极点与单位增益带宽，与对称网n_mir保持匹配权重。"
+    }
+  }
+}

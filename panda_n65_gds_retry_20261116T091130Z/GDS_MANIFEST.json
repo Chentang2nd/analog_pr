@@ -1,0 +1,22 @@
+{
+  "source": "/content/panda_route_retry_20261116T091130Z",
+  "qualification": "INCOMPLETE ROUTING; NOT DRC/LVS QUALIFIED",
+  "files": {
+    "double_tail_comparator.gp.gds": {
+      "bytes": 20110,
+      "sha256": "52ddaf433466d963ec3d025e488dbf574cb145d84da95a935d38290868c63f0d"
+    },
+    "double_tail_comparator.pp.gds": {
+      "bytes": 41870,
+      "sha256": "1973e14ccabd47f1d1d9fa60119cc6bdc283dbb3746883e71ad14eedf0ff7846"
+    },
+    "double_tail_comparator.route.gds": {
+      "bytes": 206710322,
+      "sha256": "fab29a4f5bb633396f530505a7474465f8602eb8a538aa6c674419091384c488"
+    },
+    "double_tail_comparator.route_wires.gds": {
+      "bytes": 206690354,
+      "sha256": "aafaf5b580c0644d99f47c229c167789ead2c9aa352f15b929ac38d98319b7d9"
+    }
+  }
+}

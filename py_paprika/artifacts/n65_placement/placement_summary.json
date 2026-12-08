@@ -1,0 +1,233 @@
+{
+  "engine": "py_paprika",
+  "version": "0.1.0",
+  "top_cell": "double_tail_comparator",
+  "mode": "hybrid",
+  "channel_spacing_nm": 800,
+  "total_instances": 12,
+  "placed_instances": 12,
+  "symmetry_axis_x_nm": 4160,
+  "core_bbox_nm": [
+    1000,
+    1000,
+    7320,
+    8660
+  ],
+  "core_width_nm": 6320,
+  "core_height_nm": 7660,
+  "core_area_um2": 48.4112,
+  "hpwl_nm": 41505,
+  "hpwl_um": 41.505,
+  "weighted_hpwl_nm": 86828.0,
+  "pr_validation": {
+    "rule": "all pch must be grouped; nch may be ungrouped",
+    "pass": true,
+    "missing_pch": [],
+    "ungrouped_nch": [],
+    "pch_count": 5,
+    "nch_count": 7,
+    "grouped_count": 12
+  },
+  "sa_report": {
+    "initial_cost": 1.161654,
+    "best_cost": 0.831554,
+    "initial_hpwl_nm": 51480,
+    "best_hpwl_nm": 45090,
+    "best_area_um2": 68.0974,
+    "temperature_steps": 58,
+    "total_moves": 1392,
+    "accepted_moves": 580,
+    "noop_moves": 0,
+    "action_attempts": {
+      "swap_island": 199,
+      "rerote": 530,
+      "swap_hierarchy": 177,
+      "swap_island_normal": 95,
+      "move_island": 166,
+      "move_island_normal": 225
+    },
+    "action_accepts": {
+      "swap_island": 47,
+      "rerote": 395,
+      "swap_hierarchy": 32,
+      "swap_island_normal": 0,
+      "move_island": 33,
+      "move_island_normal": 73
+    }
+  },
+  "analytical_report": {
+    "optimizer": "Adam",
+    "iterations_run": 40,
+    "initial_lsewl": 92286.9,
+    "final_lsewl": 87582.73,
+    "initial_ovl_ratio": 0.0,
+    "final_ovl_ratio": 0.03745,
+    "initial_sym_err": 0.0,
+    "final_sym_err": 0.0,
+    "final_lambda_ovl": 1.0041,
+    "final_lambda_sym": 1.0,
+    "legalized_hpwl_nm": 40045,
+    "legalized_area_um2": 53.5434,
+    "history_tail": [
+      {
+        "iter": 1.0,
+        "lsewl": 85633.57,
+        "ovl_ratio": 0.12023,
+        "sym_err_nm": 0.0,
+        "lambda_ovl": 1.0
+      },
+      {
+        "iter": 2.0,
+        "lsewl": 88914.55,
+        "ovl_ratio": 0.03745,
+        "sym_err_nm": 0.0,
+        "lambda_ovl": 1.0
+      },
+      {
+        "iter": 3.0,
+        "lsewl": 92412.05,
+        "ovl_ratio": 0.03152,
+        "sym_err_nm": 0.0,
+        "lambda_ovl": 1.0032
+      },
+      {
+        "iter": 25.0,
+        "lsewl": 101964.22,
+        "ovl_ratio": 0.00082,
+        "sym_err_nm": 0.0,
+        "lambda_ovl": 1.0035
+      }
+    ]
+  },
+  "cpsat_report": {
+    "status": "FEASIBLE",
+    "solve_time_sec": 3.5354,
+    "num_instances": 12,
+    "num_options": 56,
+    "objective_value": 1075460.0,
+    "hpwl_nm": 41505,
+    "weighted_hpwl_nm": 86828.0,
+    "area_um2": 48.4112,
+    "is_optimal": false,
+    "mode": "exact_global"
+  },
+  "post_placement": {
+    "nwell_count": 1,
+    "guard_ring_contacts": 166,
+    "total_post_polygons": 181
+  },
+  "verification": {
+    "total_instances": 12,
+    "placed_instances": 12,
+    "all_instances_on_mfg_grid": true,
+    "zero_device_overlaps": true,
+    "device_overlap_pairs": [],
+    "min_horizontal_channel_nm": 800,
+    "min_vertical_channel_nm": 800,
+    "symmetric_pairs_checked": 5,
+    "symmetric_pairs_passed": 5,
+    "all_sym_pairs_mirrored": true,
+    "max_sym_port_error_nm": 0,
+    "pair_audits": [
+      {
+        "left_inst": "M1",
+        "right_inst": "M2",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M3",
+        "right_inst": "M4",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M5",
+        "right_inst": "M6",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M7",
+        "right_inst": "M8",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      },
+      {
+        "left_inst": "M9",
+        "right_inst": "M10",
+        "bbox_reflection_error_nm": 0,
+        "max_port_reflection_error_nm": 0,
+        "max_od_reflection_error_nm": 0,
+        "mirrored_ok": true
+      }
+    ],
+    "well_separation_legal": true,
+    "pmos_od_enclosed_count": 25,
+    "pmos_od_unecovered_count": 0,
+    "nmos_od_in_nwell_count": 0,
+    "zero_pin_shorts_or_drc": true,
+    "inter_net_short_count": 0,
+    "metal_spacing_violation_count": 0,
+    "gp_gds_audit": {
+      "bytes": 22394,
+      "bytes_consumed": 22394,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 312,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 17,
+        "26": 19,
+        "30": 60,
+        "31": 60,
+        "6": 60,
+        "17": 84,
+        "3": 5,
+        "131": 60
+      }
+    },
+    "pp_gds_audit": {
+      "bytes": 33978,
+      "bytes_consumed": 33978,
+      "endlib": true,
+      "valid_endlib": true,
+      "error": null,
+      "boundary_count": 493,
+      "path_count": 0,
+      "text_count": 60,
+      "layer_record_counts": {
+        "75": 7,
+        "25": 21,
+        "26": 19,
+        "30": 226,
+        "31": 64,
+        "6": 64,
+        "17": 84,
+        "3": 6,
+        "36": 2,
+        "131": 60
+      }
+    },
+    "gp_polygons_match_db": true
+  },
+  "artifacts": {
+    "gp_gds": "artifacts\\n65_placement\\double_tail_comparator.gp.gds",
+    "pp_gds": "artifacts\\n65_placement\\double_tail_comparator.pp.gds",
+    "gp_json": "artifacts\\n65_placement\\gp.json",
+    "pp_json": "artifacts\\n65_placement\\pp.json",
+    "db_size_information_json": "artifacts\\n65_placement\\db_size_information.json"
+  },
+  "runtime_sec": 7.3148
+}

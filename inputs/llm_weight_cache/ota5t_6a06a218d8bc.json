@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "top_cell": "ota5t",
+    "cache_key": "6a06a218d8bc",
+    "source": "cli:agy",
+    "cli_used": "agy",
+    "llm_cli_requested": "auto",
+    "sym_net_pairs": [
+      [
+        "inp",
+        "inn"
+      ]
+    ],
+    "errors": [],
+    "created_utc": "2026-12-08T11:17:01.877041+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "inn": {
+      "net_name": "inn",
+      "w_c": 9.5,
+      "w_r": 4.5,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "差分输入负端（高阻栅极节点），对寄生电容与耦合失配极度敏感，电流极小故串联电阻灵敏度中等偏低，与 inp 严格匹配。"
+    },
+    "inp": {
+      "net_name": "inp",
+      "w_c": 9.5,
+      "w_r": 4.5,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "差分输入正端（高阻栅极节点），对寄生电容与耦合失配极度敏感，电流极小故串联电阻灵敏度中等偏低，与 inn 严格匹配。"
+    },
+    "n_mir": {
+      "net_name": "n_mir",
+      "w_c": 7.5,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "current_mirror_node",
+      "reason": "PMOS 有源负载电流镜内部节点（二极管连接 M3 并驱动 M4 栅），寄生电容决定镜像非主极点位置与相位裕度，支路电流流经漏栅连接需控制压降失配。"
+    },
+    "n_tail": {
+      "net_name": "n_tail",
+      "w_c": 6.0,
+      "w_r": 8.5,
+      "is_aggressor": false,
+      "role": "tail_source_node",
+      "reason": "差分对共源尾电流节点，承载两路合并的完整尾电流，寄生电阻会造成显著 IR 压降与源极退化失配；寄生电容在高频下削弱共模抑制比（CMRR）。"
+    },
+    "vbias": {
+      "net_name": "vbias",
+      "w_c": 2.0,
+      "w_r": 2.5,
+      "is_aggressor": false,
+      "role": "dc_bias",
+      "reason": "尾电流源 M5 的静态直流栅极偏置线，纯高阻静态节点，对寄生电容与走线串联电阻敏感度均较低，且无开关瞬态攻击性。"
+    },
+    "vout": {
+      "net_name": "vout",
+      "w_c": 9.0,
+      "w_r": 5.5,
+      "is_aggressor": false,
+      "role": "high_gain_output",
+      "reason": "五管 OTA 单端高阻抗高增益输出节点，寄生电容直接降低主极点频率与单位增益带宽并易受耦合干扰，漏极信号支路需兼顾适度走线电阻。"
+    }
+  }
+}

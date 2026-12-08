@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "top_cell": "double_tail_comparator",
+    "cache_key": "0322b4fedec8",
+    "source": "cli:agy",
+    "cli_used": "agy",
+    "llm_cli_requested": "agy",
+    "sym_net_pairs": [
+      [
+        "vinp",
+        "vinn"
+      ],
+      [
+        "voutp",
+        "voutn"
+      ],
+      [
+        "net3",
+        "net1"
+      ]
+    ],
+    "errors": [],
+    "created_utc": "2026-12-08T10:58:34.411612+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "clk": {
+      "net_name": "clk",
+      "w_c": 5.0,
+      "w_r": 8.5,
+      "is_aggressor": true,
+      "role": "clock_signal",
+      "reason": "Fast-switching clock driving precharge PMOS (M3, M4) and first-stage tail NMOS (MT1); skew/RC delay harms reset-to-evaluate timing and fast edges inject coupling noise."
+    },
+    "clkb": {
+      "net_name": "clkb",
+      "w_c": 4.5,
+      "w_r": 8.2,
+      "is_aggressor": true,
+      "role": "comp_clock_signal",
+      "reason": "Fast-switching complementary clock enabling latch PMOS tail switch (MT2.G); requires low-skew low-R delivery for clk/clkb alignment and acts as a digital switching aggressor."
+    },
+    "net0": {
+      "net_name": "net0",
+      "w_c": 5.5,
+      "w_r": 8.5,
+      "is_aggressor": false,
+      "role": "preamp_tail",
+      "reason": "First-stage common-source tail node (M1.S/M2.S/MT1.D); carries full differential pair evaluation current requiring low IR drop (high w_r), moderate common-mode capacitance sensitivity."
+    },
+    "net1": {
+      "net_name": "net1",
+      "w_c": 9.2,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "preamp_di_node",
+      "reason": "First-stage dynamic integrating drain node (M2.D/M4.D driving M10.G); matched with net3 as critical dynamic amplification node controlling second-stage latch evaluation."
+    },
+    "net2": {
+      "net_name": "net2",
+      "w_c": 5.5,
+      "w_r": 8.8,
+      "is_aggressor": false,
+      "role": "latch_tail",
+      "reason": "Second-stage PMOS latch common-source tail node (M5.S/M6.S/MT2.D); supplies peak regenerative transient current so series resistance directly degrades latch regeneration speed."
+    },
+    "net3": {
+      "net_name": "net3",
+      "w_c": 9.2,
+      "w_r": 6.5,
+      "is_aggressor": false,
+      "role": "preamp_di_node",
+      "reason": "First-stage dynamic integrating drain node (M1.D/M3.D driving M9.G); capacitance mismatch directly converts to input-referred offset and slows pre-amp integration."
+    },
+    "vinn": {
+      "net_name": "vinn",
+      "w_c": 9.5,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "Negative differential input gate (M2.G); matched with vinp for input offset and kickback symmetry, high w_c and lower gate-only w_r."
+    },
+    "vinp": {
+      "net_name": "vinp",
+      "w_c": 9.5,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "diff_input",
+      "reason": "Positive differential input gate (M1.G); mismatch or excess capacitance degrades input bandwidth, kickback balance, and offset, while pure gate current makes w_r moderate."
+    },
+    "voutn": {
+      "net_name": "voutn",
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_latch_out",
+      "reason": "Regenerative cross-coupled latch node and negative output (M5/M6/M7/M8/M10); matched with voutp for zero systematic latch offset and fast regeneration."
+    },
+    "voutp": {
+      "net_name": "voutp",
+      "w_c": 9.8,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "regen_latch_out",
+      "reason": "Regenerative cross-coupled latch node and positive output (M5/M6/M7/M8/M9); parasitic capacitance directly sets regeneration tau and offset, while resistance slows output drive."
+    }
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "top_cell": "double_tail_comparator",
+  "rule_mode": "pdk-accurate",
+  "forced_shield_nets": [],
+  "iterations_used": 2,
+  "multi_pin_nets_total": 9,
+  "multi_pin_nets_routed": 9,
+  "single_pin_ports_labeled": 3,
+  "total_wires": 45,
+  "total_vias": 56,
+  "total_wirelength_nm": 41850,
+  "files": {
+    "route_gds": "F:\\analog_pr\\artifacts\\n65_v2_mode_a\\double_tail_comparator.route.gds",
+    "route_gds_bytes": 57558,
+    "route_wires_gds": "F:\\analog_pr\\artifacts\\n65_v2_mode_a\\double_tail_comparator.route_wires.gds",
+    "route_wires_gds_bytes": 14236,
+    "route_wires_json": "F:\\analog_pr\\artifacts\\n65_v2_mode_a\\double_tail_comparator.route_wires.json",
+    "route_wires_json_bytes": 39866
+  },
+  "gds_audit": {
+    "route_gds": {
+      "bytes": 57558,
+      "bytes_consumed": 57558,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 892,
+      "path_count": 0,
+      "text_count": 8,
+      "layer_record_counts": {
+        "75": 13,
+        "26": 27,
+        "30": 177,
+        "31": 177,
+        "6": 89,
+        "17": 132,
+        "25": 26,
+        "3": 1,
+        "36": 2,
+        "55": 7,
+        "35": 5,
+        "34": 16,
+        "33": 33,
+        "32": 71,
+        "54": 16,
+        "53": 22,
+        "52": 28,
+        "51": 50,
+        "136": 2,
+        "131": 6
+      }
+    },
+    "route_wires_gds": {
+      "bytes": 14236,
+      "bytes_consumed": 14236,
+      "endlib": true,
+      "error": null,
+      "boundary_count": 215,
+      "path_count": 0,
+      "text_count": 8,
+      "layer_record_counts": {
+        "36": 2,
+        "31": 46,
+        "32": 63,
+        "33": 31,
+        "34": 14,
+        "35": 3,
+        "51": 32,
+        "52": 14,
+        "53": 8,
+        "54": 2,
+        "136": 2,
+        "131": 6
+      }
+    }
+  },
+  "independent_geometric_verification": {
+    "all_multi_pin_nets_connected": true,
+    "zero_inter_net_shorts": true,
+    "all_lvs_ports_labeled": true,
+    "connected_multi_pin_nets": [
+      "VDD",
+      "VSS",
+      "clk",
+      "double_tail_comparator_net0",
+      "double_tail_comparator_net1",
+      "double_tail_comparator_net2",
+      "double_tail_comparator_net3",
+      "voutn",
+      "voutp"
+    ],
+    "open_nets": {},
+    "shorted_net_pairs": [],
+    "missing_lvs_labels": [],
+    "labeled_ports_found": [
+      "VDD",
+      "VSS",
+      "clk",
+      "clkb",
+      "vinn",
+      "vinp",
+      "voutn",
+      "voutp"
+    ],
+    "metal_polygon_counts": {
+      "M1": 177,
+      "M2": 71,
+      "M3": 33,
+      "M4": 16,
+      "M5": 5,
+      "M6": 2
+    },
+    "via_polygon_counts": {
+      "VIA1": 50,
+      "VIA2": 28,
+      "VIA3": 22,
+      "VIA4": 16,
+      "VIA5": 7
+    }
+  },
+  "drc_verification": {
+    "drc_clean": true,
+    "violation_count": 0,
+    "checked_metals": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "checked_vias": [
+      "VIA1",
+      "VIA2",
+      "VIA3",
+      "VIA4",
+      "VIA5"
+    ],
+    "violations": []
+  },
+  "electrical_and_matching_verification": {
+    "all_pairs_matched": true,
+    "cap_tol_ff": 0.1,
+    "coup_tol_ff": 0.05,
+    "res_tol_ohm": 5.0,
+    "net_parasitics": {
+      "VDD": {
+        "r_eff_ohm": 0.0,
+        "c_gnd_ff": 0.0,
+        "c_couple_ff": 0.0,
+        "c_total_ff": 0.0,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 0,
+        "via_counts_by_layer": {}
+      },
+      "VSS": {
+        "r_eff_ohm": 19.677083,
+        "c_gnd_ff": 0.196222,
+        "c_couple_ff": 0.112779,
+        "c_total_ff": 0.309002,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 2090,
+        "via_counts_by_layer": {
+          "VIA1": 5
+        }
+      },
+      "clk": {
+        "r_eff_ohm": 45.022222,
+        "c_gnd_ff": 0.485911,
+        "c_couple_ff": 0.05417,
+        "c_total_ff": 0.540081,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 7505,
+        "via_counts_by_layer": {
+          "VIA1": 3,
+          "VIA2": 2,
+          "VIA3": 2,
+          "VIA4": 2
+        }
+      },
+      "clkb": {
+        "r_eff_ohm": 0.0,
+        "c_gnd_ff": 0.0,
+        "c_couple_ff": 0.0,
+        "c_total_ff": 0.0,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 0,
+        "via_counts_by_layer": {}
+      },
+      "double_tail_comparator_net0": {
+        "r_eff_ohm": 22.1,
+        "c_gnd_ff": 0.259699,
+        "c_couple_ff": 0.044868,
+        "c_total_ff": 0.304567,
+        "k_clk_ff": 0.000369,
+        "wirelength_nm": 3240,
+        "via_counts_by_layer": {
+          "VIA1": 4
+        }
+      },
+      "double_tail_comparator_net1": {
+        "r_eff_ohm": 44.349444,
+        "c_gnd_ff": 0.446667,
+        "c_couple_ff": 0.30066,
+        "c_total_ff": 0.747327,
+        "k_clk_ff": 0.0081,
+        "wirelength_nm": 6595,
+        "via_counts_by_layer": {
+          "VIA1": 3,
+          "VIA2": 3,
+          "VIA3": 3
+        }
+      },
+      "double_tail_comparator_net2": {
+        "r_eff_ohm": 19.9125,
+        "c_gnd_ff": 0.199211,
+        "c_couple_ff": 0.094724,
+        "c_total_ff": 0.293934,
+        "k_clk_ff": 0.000115,
+        "wirelength_nm": 2365,
+        "via_counts_by_layer": {
+          "VIA1": 4
+        }
+      },
+      "double_tail_comparator_net3": {
+        "r_eff_ohm": 44.349444,
+        "c_gnd_ff": 0.446667,
+        "c_couple_ff": 0.30198,
+        "c_total_ff": 0.748647,
+        "k_clk_ff": 0.009722,
+        "wirelength_nm": 6595,
+        "via_counts_by_layer": {
+          "VIA1": 3,
+          "VIA2": 3,
+          "VIA3": 3
+        }
+      },
+      "vinn": {
+        "r_eff_ohm": 0.0,
+        "c_gnd_ff": 0.0,
+        "c_couple_ff": 0.0,
+        "c_total_ff": 0.0,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 0,
+        "via_counts_by_layer": {}
+      },
+      "vinp": {
+        "r_eff_ohm": 0.0,
+        "c_gnd_ff": 0.0,
+        "c_couple_ff": 0.0,
+        "c_total_ff": 0.0,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 0,
+        "via_counts_by_layer": {}
+      },
+      "voutn": {
+        "r_eff_ohm": 45.151389,
+        "c_gnd_ff": 0.491925,
+        "c_couple_ff": 0.40059,
+        "c_total_ff": 0.892515,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 6730,
+        "via_counts_by_layer": {
+          "VIA1": 5,
+          "VIA2": 3
+        }
+      },
+      "voutp": {
+        "r_eff_ohm": 45.151389,
+        "c_gnd_ff": 0.493402,
+        "c_couple_ff": 0.396653,
+        "c_total_ff": 0.890055,
+        "k_clk_ff": 0.0,
+        "wirelength_nm": 6730,
+        "via_counts_by_layer": {
+          "VIA1": 5,
+          "VIA2": 3
+        }
+      }
+    },
+    "pair_matching": [
+      {
+        "net_a": "voutp",
+        "net_b": "voutn",
+        "c_total_a_ff": 0.890055,
+        "c_total_b_ff": 0.892515,
+        "delta_c_ff": 0.00246,
+        "r_eff_a_ohm": 45.151389,
+        "r_eff_b_ohm": 45.151389,
+        "delta_r_ohm": 0.0,
+        "k_clk_a_ff": 0.0,
+        "k_clk_b_ff": 0.0,
+        "delta_k_clk_ff": 0.0,
+        "via_diff_by_layer": {
+          "VIA1": 0,
+          "VIA2": 0
+        },
+        "cap_tol_ff": 0.1,
+        "coup_tol_ff": 0.05,
+        "res_tol_ohm": 5.0,
+        "passed": true
+      },
+      {
+        "net_a": "double_tail_comparator_net3",
+        "net_b": "double_tail_comparator_net1",
+        "c_total_a_ff": 0.748647,
+        "c_total_b_ff": 0.747327,
+        "delta_c_ff": 0.00132,
+        "r_eff_a_ohm": 44.349444,
+        "r_eff_b_ohm": 44.349444,
+        "delta_r_ohm": 0.0,
+        "k_clk_a_ff": 0.009722,
+        "k_clk_b_ff": 0.0081,
+        "delta_k_clk_ff": 0.001622,
+        "via_diff_by_layer": {
+          "VIA1": 0,
+          "VIA2": 0,
+          "VIA3": 0
+        },
+        "cap_tol_ff": 0.1,
+        "coup_tol_ff": 0.05,
+        "res_tol_ohm": 5.0,
+        "passed": true
+      }
+    ]
+  },
+  "net_records": {
+    "VDD": {
+      "net_name": "VDD",
+      "routed": true,
+      "num_logical_pins": 16,
+      "num_target_components": 14,
+      "connected_components": 14,
+      "wire_count": 0,
+      "via_count": 0,
+      "wirelength_nm": 0,
+      "sized_width_nm": 240,
+      "symmetric_partner": null,
+      "symmetry_ratio": 0.0,
+      "failure_reason": null,
+      "weight_c": 0.0,
+      "weight_r": 0.0,
+      "is_aggressor": false
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "routed": true,
+      "num_logical_pins": 18,
+      "num_target_components": 16,
+      "connected_components": 16,
+      "wire_count": 2,
+      "via_count": 5,
+      "wirelength_nm": 2090,
+      "sized_width_nm": 240,
+      "symmetric_partner": null,
+      "symmetry_ratio": 0.0,
+      "failure_reason": null,
+      "weight_c": 0.0,
+      "weight_r": 0.0,
+      "is_aggressor": false
+    },
+    "clk": {
+      "net_name": "clk",
+      "routed": true,
+      "num_logical_pins": 3,
+      "num_target_components": 3,
+      "connected_components": 3,
+      "wire_count": 5,
+      "via_count": 9,
+      "wirelength_nm": 7505,
+      "sized_width_nm": 100,
+      "symmetric_partner": "clk",
+      "symmetry_ratio": 0.7780104004862565,
+      "failure_reason": null,
+      "weight_c": 5.0,
+      "weight_r": 8.5,
+      "is_aggressor": true
+    },
+    "clkb": {
+      "net_name": "clkb",
+      "routed": true,
+      "num_logical_pins": 1,
+      "num_target_components": 1,
+      "connected_components": 1,
+      "wire_count": 0,
+      "via_count": 0,
+      "wirelength_nm": 0,
+      "sized_width_nm": 100,
+      "symmetric_partner": null,
+      "symmetry_ratio": 0.0,
+      "failure_reason": null,
+      "weight_c": 4.5,
+      "weight_r": 8.2,
+      "is_aggressor": true
+    },
+    "double_tail_comparator_net0": {
+      "net_name": "double_tail_comparator_net0",
+      "routed": true,
+      "num_logical_pins": 3,
+      "num_target_components": 5,
+      "connected_components": 5,
+      "wire_count": 4,
+      "via_count": 4,
+      "wirelength_nm": 3240,
+      "sized_width_nm": 100,
+      "symmetric_partner": "double_tail_comparator_net0",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 5.5,
+      "weight_r": 8.5,
+      "is_aggressor": false
+    },
+    "double_tail_comparator_net1": {
+      "net_name": "double_tail_comparator_net1",
+      "routed": true,
+      "num_logical_pins": 3,
+      "num_target_components": 3,
+      "connected_components": 3,
+      "wire_count": 6,
+      "via_count": 9,
+      "wirelength_nm": 6595,
+      "sized_width_nm": 100,
+      "symmetric_partner": "double_tail_comparator_net3",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 9.2,
+      "weight_r": 6.5,
+      "is_aggressor": false
+    },
+    "double_tail_comparator_net2": {
+      "net_name": "double_tail_comparator_net2",
+      "routed": true,
+      "num_logical_pins": 3,
+      "num_target_components": 5,
+      "connected_components": 5,
+      "wire_count": 2,
+      "via_count": 4,
+      "wirelength_nm": 2365,
+      "sized_width_nm": 100,
+      "symmetric_partner": "double_tail_comparator_net2",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 5.5,
+      "weight_r": 8.8,
+      "is_aggressor": false
+    },
+    "double_tail_comparator_net3": {
+      "net_name": "double_tail_comparator_net3",
+      "routed": true,
+      "num_logical_pins": 3,
+      "num_target_components": 3,
+      "connected_components": 3,
+      "wire_count": 6,
+      "via_count": 9,
+      "wirelength_nm": 6595,
+      "sized_width_nm": 100,
+      "symmetric_partner": "double_tail_comparator_net1",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 9.2,
+      "weight_r": 6.5,
+      "is_aggressor": false
+    },
+    "vinn": {
+      "net_name": "vinn",
+      "routed": true,
+      "num_logical_pins": 1,
+      "num_target_components": 1,
+      "connected_components": 1,
+      "wire_count": 0,
+      "via_count": 0,
+      "wirelength_nm": 0,
+      "sized_width_nm": 100,
+      "symmetric_partner": "vinp",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 9.5,
+      "weight_r": 4.0,
+      "is_aggressor": false
+    },
+    "vinp": {
+      "net_name": "vinp",
+      "routed": true,
+      "num_logical_pins": 1,
+      "num_target_components": 1,
+      "connected_components": 1,
+      "wire_count": 0,
+      "via_count": 0,
+      "wirelength_nm": 0,
+      "sized_width_nm": 100,
+      "symmetric_partner": "vinn",
+      "symmetry_ratio": 1.0,
+      "failure_reason": null,
+      "weight_c": 9.5,
+      "weight_r": 4.0,
+      "is_aggressor": false
+    },
+    "voutn": {
+      "net_name": "voutn",
+      "routed": true,
+      "num_logical_pins": 5,
+      "num_target_components": 5,
+      "connected_components": 5,
+      "wire_count": 10,
+      "via_count": 8,
+      "wirelength_nm": 6730,
+      "sized_width_nm": 100,
+      "symmetric_partner": "voutp",
+      "symmetry_ratio": 0.8931575358035917,
+      "failure_reason": null,
+      "weight_c": 9.8,
+      "weight_r": 8.0,
+      "is_aggressor": false
+    },
+    "voutp": {
+      "net_name": "voutp",
+      "routed": true,
+      "num_logical_pins": 5,
+      "num_target_components": 5,
+      "connected_components": 5,
+      "wire_count": 10,
+      "via_count": 8,
+      "wirelength_nm": 6730,
+      "sized_width_nm": 100,
+      "symmetric_partner": "voutn",
+      "symmetry_ratio": 0.8931575358035917,
+      "failure_reason": null,
+      "weight_c": 9.8,
+      "weight_r": 8.0,
+      "is_aggressor": false
+    }
+  }
+}

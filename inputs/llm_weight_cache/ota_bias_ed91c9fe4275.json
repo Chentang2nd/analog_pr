@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "top_cell": "ota_bias",
+    "cache_key": "ed91c9fe4275",
+    "source": "topological_fallback",
+    "cli_used": null,
+    "llm_cli_requested": "off",
+    "sym_net_pairs": [],
+    "errors": [],
+    "created_utc": "2026-12-08T11:20:44.534206+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "inn": {
+      "net_name": "inn",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    },
+    "inp": {
+      "net_name": "inp",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    },
+    "n_mir": {
+      "net_name": "n_mir",
+      "w_c": 8.0,
+      "w_r": 6.0,
+      "is_aggressor": false,
+      "role": "gain_stage",
+      "reason": "Active gain/oscillator stage node driving subsequent gate(s)."
+    },
+    "n_tail": {
+      "net_name": "n_tail",
+      "w_c": 5.0,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "tail_node",
+      "reason": "Shared tail/current-path node; IR-drop and source-degeneration resistance critical."
+    },
+    "vbias": {
+      "net_name": "vbias",
+      "w_c": 2.0,
+      "w_r": 1.5,
+      "is_aggressor": false,
+      "role": "dc_bias",
+      "reason": "Static DC bias node driving high-impedance gate(s); non-aggressor."
+    },
+    "vout": {
+      "net_name": "vout",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    }
+  }
+}

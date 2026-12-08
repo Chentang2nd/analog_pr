@@ -1,0 +1,561 @@
+[INFO] Start initializing BTreePlace...
+[INFO] Parsing Param file: /content/panda_route_retry_20261116T091130Z/allconfig.json
+[INFO] Parsing Netlist file: /content/panda_route_retry_20261116T091130Z/topology_clean.sp
+[INFO] Parsing Stdcell file: /content/panda_route_retry_20261116T091130Z/stdcell.json
+[ERROR] Cannot open symmetry JSON file: 
+[INFO] Parsing PCell from: /content/panda_route_retry_20261116T091130Z/pcells with stdcell list: /content/panda_route_retry_20261116T091130Z/stdcell.json
+[INFO] Parsing Multi Symmetry from /content/panda_route_retry_20261116T091130Z/multi_symmetric_group.json
+[INFO] Print HierDB.
+SubCkts
+SubCkt double_tail_comparator : double_tail_comparator
+depth 0
+double_tail_comparator_M1 double_tail_comparator_M10 double_tail_comparator_M2 double_tail_comparator_M3 double_tail_comparator_M4 double_tail_comparator_M5 double_tail_comparator_M6 double_tail_comparator_M7 double_tail_comparator_M8 double_tail_comparator_M9 double_tail_comparator_MT1 double_tail_comparator_MT2 
+Cells
+double_tail_comparator : (idx 0, type double_tail_comparator, depth 0) double_tail_comparator_M1 : (idx 1, type nch, depth 1, width 1850, height 1180) double_tail_comparator_M10 : (idx 2, type nch, depth 1, width 1850, height 1180) double_tail_comparator_M2 : (idx 3, type nch, depth 1, width 1850, height 1180) double_tail_comparator_M3 : (idx 4, type pch, depth 1, width 1850, height 1180) double_tail_comparator_M4 : (idx 5, type pch, depth 1, width 1850, height 1180) double_tail_comparator_M5 : (idx 6, type pch, depth 1, width 1850, height 1180) double_tail_comparator_M6 : (idx 7, type pch, depth 1, width 1850, height 1180) double_tail_comparator_M7 : (idx 8, type nch, depth 1, width 1850, height 1180) double_tail_comparator_M8 : (idx 9, type nch, depth 1, width 1850, height 1180) double_tail_comparator_M9 : (idx 10, type nch, depth 1, width 1850, height 1180) double_tail_comparator_MT1 : (idx 11, type nch, depth 1, width 1850, height 1180) double_tail_comparator_MT2 : (idx 12, type pch, depth 1, width 1850, height 1180) 
+Pins
+double_tail_comparator_GR : 0 (No Net) double_tail_comparator_M1_0 : (idx 1, net double_tail_comparator_net3)  double_tail_comparator_M1_1 : (idx 2, net vinp)  double_tail_comparator_M1_2 : (idx 3, net double_tail_comparator_net0)  double_tail_comparator_M1_3 : (idx 4, net VSS)  double_tail_comparator_M10_0 : (idx 5, net voutn)  double_tail_comparator_M10_1 : (idx 6, net double_tail_comparator_net1)  double_tail_comparator_M10_2 : (idx 7, net VSS)  double_tail_comparator_M10_3 : (idx 8, net VSS)  double_tail_comparator_M2_0 : (idx 9, net double_tail_comparator_net1)  double_tail_comparator_M2_1 : (idx 10, net vinn)  double_tail_comparator_M2_2 : (idx 11, net double_tail_comparator_net0)  double_tail_comparator_M2_3 : (idx 12, net VSS)  double_tail_comparator_M3_0 : (idx 13, net double_tail_comparator_net3)  double_tail_comparator_M3_1 : (idx 14, net clk)  double_tail_comparator_M3_2 : (idx 15, net VDD)  double_tail_comparator_M3_3 : (idx 16, net VDD)  double_tail_comparator_M4_0 : (idx 17, net double_tail_comparator_net1)  double_tail_comparator_M4_1 : (idx 18, net clk)  double_tail_comparator_M4_2 : (idx 19, net VDD)  double_tail_comparator_M4_3 : (idx 20, net VDD)  double_tail_comparator_M5_0 : (idx 21, net voutp)  double_tail_comparator_M5_1 : (idx 22, net voutn)  double_tail_comparator_M5_2 : (idx 23, net double_tail_comparator_net2)  double_tail_comparator_M5_3 : (idx 24, net VDD)  double_tail_comparator_M6_0 : (idx 25, net voutn)  double_tail_comparator_M6_1 : (idx 26, net voutp)  double_tail_comparator_M6_2 : (idx 27, net double_tail_comparator_net2)  double_tail_comparator_M6_3 : (idx 28, net VDD)  double_tail_comparator_M7_0 : (idx 29, net voutp)  double_tail_comparator_M7_1 : (idx 30, net voutn)  double_tail_comparator_M7_2 : (idx 31, net VSS)  double_tail_comparator_M7_3 : (idx 32, net VSS)  double_tail_comparator_M8_0 : (idx 33, net voutn)  double_tail_comparator_M8_1 : (idx 34, net voutp)  double_tail_comparator_M8_2 : (idx 35, net VSS)  double_tail_comparator_M8_3 : (idx 36, net VSS)  double_tail_comparator_M9_0 : (idx 37, net voutp)  double_tail_comparator_M9_1 : (idx 38, net double_tail_comparator_net3)  double_tail_comparator_M9_2 : (idx 39, net VSS)  double_tail_comparator_M9_3 : (idx 40, net VSS)  double_tail_comparator_MT1_0 : (idx 41, net double_tail_comparator_net0)  double_tail_comparator_MT1_1 : (idx 42, net clk)  double_tail_comparator_MT1_2 : (idx 43, net VSS)  double_tail_comparator_MT1_3 : (idx 44, net VSS)  double_tail_comparator_MT2_0 : (idx 45, net double_tail_comparator_net2)  double_tail_comparator_MT2_1 : (idx 46, net clkb)  double_tail_comparator_MT2_2 : (idx 47, net VDD)  double_tail_comparator_MT2_3 : (idx 48, net VDD)  VDD : (idx 49, net VDD)  VSS : (idx 50, net VSS)  
+Nets
+Net VDD
+double_tail_comparator_M3_2 double_tail_comparator_M3_3 double_tail_comparator_M4_2 double_tail_comparator_M4_3 double_tail_comparator_M5_3 double_tail_comparator_M6_3 double_tail_comparator_MT2_2 double_tail_comparator_MT2_3 VDD 
+Net VSS
+double_tail_comparator_M1_3 double_tail_comparator_M10_2 double_tail_comparator_M10_3 double_tail_comparator_M2_3 double_tail_comparator_M7_2 double_tail_comparator_M7_3 double_tail_comparator_M8_2 double_tail_comparator_M8_3 double_tail_comparator_M9_2 double_tail_comparator_M9_3 double_tail_comparator_MT1_2 double_tail_comparator_MT1_3 VSS 
+Net clkb
+double_tail_comparator_MT2_1 
+Net voutp
+double_tail_comparator_M5_0 double_tail_comparator_M6_1 double_tail_comparator_M7_0 double_tail_comparator_M8_1 double_tail_comparator_M9_0 
+Net voutn
+double_tail_comparator_M10_0 double_tail_comparator_M5_1 double_tail_comparator_M6_0 double_tail_comparator_M7_1 double_tail_comparator_M8_0 
+Net clk
+double_tail_comparator_M3_1 double_tail_comparator_M4_1 double_tail_comparator_MT1_1 
+Net vinp
+double_tail_comparator_M1_1 
+Net vinn
+double_tail_comparator_M2_1 
+Net double_tail_comparator_net3
+double_tail_comparator_M1_0 double_tail_comparator_M3_0 double_tail_comparator_M9_1 
+Net double_tail_comparator_net0
+double_tail_comparator_M1_2 double_tail_comparator_M2_2 double_tail_comparator_MT1_0 
+Net double_tail_comparator_net1
+double_tail_comparator_M10_1 double_tail_comparator_M2_0 double_tail_comparator_M4_0 
+Net double_tail_comparator_net2
+double_tail_comparator_M5_2 double_tail_comparator_M6_2 double_tail_comparator_MT2_0 
+SubCkt Inter & Intra Nets
+Subckt double_tail_comparator Inter Nets:
+VDD VSS clkb voutp voutn clk vinp vinn 
+Subckt double_tail_comparator Intra Nets:
+VDD VSS clkb voutp voutn clk vinp vinn double_tail_comparator_net3 double_tail_comparator_net0 double_tail_comparator_net1 double_tail_comparator_net2 
+Constraints
+add_Normal_node: double_tail_comparator_M1 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M10 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M2 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M3 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M4 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M5 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M6 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M7 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M8 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_M9 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_MT1 width: 1850 height: 1180
+add_Normal_node: double_tail_comparator_MT2 width: 1850 height: 1180
+preorder_squence: 4 9 8 2 6 
+group 0 Contour Node: 14
+group 0 Contour Node: 15
+group 0 Contour Node: 16
+group 1 Contour Node: 17
+group 2 Contour Node: 18
+group 2 Contour Node: 19
+group 3 Contour Node: 20
+group 3 Contour Node: 21
+Trying to insert external node 10 as child of contour node 16
+Trying to insert external node 11 as child of contour node 20
+After update_contour_child
+Symmetric Island 12 Width: 10250, Height: 5520
+Symmetric Island without normal node 12 Width: 8200, Height: 5520
+Hierarchy Node Idx: 12, Parent: 13, Left: -1, Right: -1
+Hierarchy Node Idx: 13, Parent: -1, Left: 12, Right: -1
+Top level preorder sequence data: 12 
+group (0, 14) Contour Node: 14
+group (1, 15) Contour Node: 15
+group (2, 16) Contour Node: 16
+group (3, 17) Contour Node: 17
+[INFO] Built a random initial HB*-Tree with four contour groups.
+[INFO] Parsing Placement Params from: /content/panda_route_retry_20261116T091130Z/placepr.json
+[INFO] Initialize LSEWL constansts:
+[INFO] Initialize Overlap Constants:
+[DEBUG] Aux Constant totArea: 26196000.000000
+[DEBUG] Aux Constant totWidthSquare: 0.000000
+[DEBUG] Factor Init lsewl_factor: 1.000000
+[DEBUG] Factor Init overlap_factor: 0.000119
+[DEBUG] Factor Init symmetry_factor: 30.000000
+[DEBUG] Factor Init lsewl_factor: 1.000000
+[DEBUG] Factor Init overlap_factor: 0.000119
+[DEBUG] Factor Init symmetry_factor: 30.000000
+[INFO] Start writing global placement output...
+[INFO] Start writing placement json to /content/panda_route_retry_20261116T091130Z/routing_result/gp.json ...
+[INFO] Finish writing placement json.
+[INFO] Start writing global placement to /content/panda_route_retry_20261116T091130Z/routing_result/double_tail_comparator.gp.gds ...
+cell: double_tail_comparator_M1 idx:1 x: 1710 y: 2380 w: 1850 h: 1180 rotate_time: 0 mirror flag: 1
+cell: double_tail_comparator_M10 idx:2 x: 1000 y: 3760 w: 1180 h: 1850 rotate_time: 90 mirror flag: 1
+cell: double_tail_comparator_M2 idx:3 x: 3760 y: 2380 w: 1850 h: 1180 rotate_time: 0 mirror flag: 0
+cell: double_tail_comparator_M3 idx:4 x: 1710 y: 5810 w: 1850 h: 1180 rotate_time: 0 mirror flag: 1
+cell: double_tail_comparator_M4 idx:5 x: 3760 y: 5810 w: 1850 h: 1180 rotate_time: 0 mirror flag: 0
+cell: double_tail_comparator_M5 idx:6 x: 1710 y: 1000 w: 1850 h: 1180 rotate_time: 180 mirror flag: 1
+cell: double_tail_comparator_M6 idx:7 x: 3760 y: 1000 w: 1850 h: 1180 rotate_time: 180 mirror flag: 0
+cell: double_tail_comparator_M7 idx:8 x: 2380 y: 3760 w: 1180 h: 1850 rotate_time: 270 mirror flag: 1
+cell: double_tail_comparator_M8 idx:9 x: 3760 y: 3760 w: 1180 h: 1850 rotate_time: 270 mirror flag: 0
+cell: double_tail_comparator_M9 idx:10 x: 5140 y: 3760 w: 1180 h: 1850 rotate_time: 90 mirror flag: 0
+cell: double_tail_comparator_MT1 idx:11 x: 5810 y: 5810 w: 1850 h: 1180 rotate_time: 0 mirror flag: 0
+cell: double_tail_comparator_MT2 idx:12 x: 5810 y: 2380 w: 1850 h: 1180 rotate_time: 0 mirror flag: 0
+[INFO] Finish writing global placement gds.
+[INFO] Finish writing global placement.
+ Name : double_tail_comparator_M1 , db_idx: 1x=1710, y=2380, width=1850, height=1180
+ Name : double_tail_comparator_M10 , db_idx: 2x=1000, y=3760, width=1180, height=1850
+ Name : double_tail_comparator_M2 , db_idx: 3x=3760, y=2380, width=1850, height=1180
+ Name : double_tail_comparator_M3 , db_idx: 4x=1710, y=5810, width=1850, height=1180
+ Name : double_tail_comparator_M4 , db_idx: 5x=3760, y=5810, width=1850, height=1180
+ Name : double_tail_comparator_M5 , db_idx: 6x=1710, y=1000, width=1850, height=1180
+ Name : double_tail_comparator_M6 , db_idx: 7x=3760, y=1000, width=1850, height=1180
+ Name : double_tail_comparator_M7 , db_idx: 8x=2380, y=3760, width=1180, height=1850
+ Name : double_tail_comparator_M8 , db_idx: 9x=3760, y=3760, width=1180, height=1850
+ Name : double_tail_comparator_M9 , db_idx: 10x=5140, y=3760, width=1180, height=1850
+ Name : double_tail_comparator_MT1 , db_idx: 11x=5810, y=5810, width=1850, height=1180
+ Name : double_tail_comparator_MT2 , db_idx: 12x=5810, y=2380, width=1850, height=1180
+LSEWL Cost tensor: 40260.8
+[INFO] Start post-procedure for placement...
+[INFO] Add NWELL GR for all PMOS
+[INFO] Generate GR for each PMOS cluster
+[INFO] Generate cell GR for each MOS cluster
+[INFO] Add GR for all NMOS
+[INFO] Generate GR for each NMOS cluster
+[INFO] Generate cell GR for each MOS cluster
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+PMOS NWELL double_tail_comparator_1_3_4_5_6_7_8_9_10_2_11_12_BULK of (480, 480, 7980, 7350)
+[INFO] Add GR for all SubCkts
+[INFO] Generate NWELL GR for each PMOS cluster
+[INFO] Add GR for all SubCkts
+[INFO] Generate GR for subckt 0
+GR of (100, -120, 8580, 7910)
+Wells100 -120 8580 7910
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+0 0.09 0 -0.005
+0 -0.005 0 0.09
+[INFO] Add Power Stripe for IOs
+[INFO] IO Net VDD with Power Stripe (-240, 10050, 8970, 11850)
+[INFO] IO Net VSS with Power Stripe (-240, -4110, 8970, -2310)
+[INFO] Post-Process finished in 6 ms.
+[INFO] Start writing post-processed placement output...
+[INFO] Start writing placement json to /content/panda_route_retry_20261116T091130Z/routing_result/pp.json ...
+[INFO] Finish writing placement json.
+The path is: /content/panda_route_retry_20261116T091130Z/routing_result/double_tail_comparator.pp.gds
+[INFO] Finish writing post-processed placement.
+[INFO] Start detailed routing...
+Layer idx: 36
+1
+Layer idx: 36
+1
+[INFO] Detailed routing graph finished
+[INFO] Routing Net List: VDD ... 
+[INFO] Routing Net List: VSS ... 
+[INFO] Routing Net List: clkb ... 
+[INFO] Routing Net List: voutp ... 
+[INFO] Routing Net List: voutn ... 
+[INFO] Routing Net List: clk ... 
+[INFO] Routing Net List: vinp ... 
+[INFO] Routing Net List: vinn ... 
+[INFO] Routing Net List: double_tail_comparator_net3 ... 
+[INFO] Routing Net List: double_tail_comparator_net0 ... 
+[INFO] Routing Net List: double_tail_comparator_net1 ... 
+[INFO] Routing Net List: double_tail_comparator_net2 ... 
+Set Subckt boundary: double_tail_comparatorDepth: 0
+Subckt_Tree Size: 13
+
+ AnalogGridRoute::route_queue_nets	Iteration 0 Unrouted nets 9,
+
+ AnalogGridRoute::route_queue_nets	Iteration 0 Unrouted nets 9,
+[INFO] One Pin Net Name: clkb 
+[INFO] One Pin Net Name: vinp 
+[INFO] One Pin Net Name: vinn 
+[INFO] Analogkernel Route Net::VDD,
+ Layer Idx: 36
+ACCEESSPOINT BOX:-240 8970 10050 11850
+Compute Box Acs: -240 8970 10050 11850 Layer: 36
+VDD
+Pin name: double_tail_comparator_M3_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:1960 2050 6140 6360
+ACCEESSPOINT BOX:2490 2580 6140 6360
+Compute Box Acs: 1960 2050 6140 6360 Layer: 31
+Compute Box Acs: 2490 2580 6140 6360 Layer: 31
+VDD
+Pin name: double_tail_comparator_M3_3
+ Layer Idx: 31
+ACCEESSPOINT BOX:2870 3140 6140 6360
+Compute Box Acs: 2870 3140 6140 6360 Layer: 31
+VDD
+Pin name: double_tail_comparator_M4_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:5070 5160 6140 6360
+ACCEESSPOINT BOX:4540 4630 6140 6360
+Compute Box Acs: 5070 5160 6140 6360 Layer: 31
+Compute Box Acs: 4540 4630 6140 6360 Layer: 31
+VDD
+Pin name: double_tail_comparator_M4_3
+ Layer Idx: 31
+ACCEESSPOINT BOX:3980 4250 6140 6360
+Compute Box Acs: 3980 4250 6140 6360 Layer: 31
+VDD
+Pin name: double_tail_comparator_M5_3
+ Layer Idx: 31
+ACCEESSPOINT BOX:1930 2200 1430 1650
+Compute Box Acs: 1930 2200 1430 1650 Layer: 31
+VDD
+Pin name: double_tail_comparator_M6_3
+ Layer Idx: 31
+ACCEESSPOINT BOX:4920 5190 1430 1650
+Compute Box Acs: 4920 5190 1430 1650 Layer: 31
+VDD
+Pin name: double_tail_comparator_MT2_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:7120 7210 2710 2930
+ACCEESSPOINT BOX:6590 6680 2710 2930
+Compute Box Acs: 7120 7210 2710 2930 Layer: 31
+Compute Box Acs: 6590 6680 2710 2930 Layer: 31
+VDD
+Pin name: double_tail_comparator_MT2_3
+ Layer Idx: 31
+ACCEESSPOINT BOX:6030 6300 2710 2930
+Compute Box Acs: 6030 6300 2710 2930 Layer: 31
+VDD
+Pin name: VDD
+ Layer Idx: 36
+ACCEESSPOINT BOX:-240 8970 10050 11850
+Compute Box Acs: -240 8970 10050 11850 Layer: 36
+Power Net !!!
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+[INFO] Net::VDD routed successfully !!!
+[INFO] Analogkernel Route Net::VSS,
+ Layer Idx: 36
+ACCEESSPOINT BOX:-240 8970 -4110 -2310
+Compute Box Acs: -240 8970 -4110 -2310 Layer: 36
+VSS
+Pin name: double_tail_comparator_M10_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:1330 1550 5070 5160
+ACCEESSPOINT BOX:1330 1550 4540 4630
+Compute Box Acs: 1330 1550 5070 5160 Layer: 31
+Compute Box Acs: 1330 1550 4540 4630 Layer: 31
+VSS
+Pin name: double_tail_comparator_M7_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:2810 3030 4010 4100
+ACCEESSPOINT BOX:2810 3030 4540 4630
+Compute Box Acs: 2810 3030 4010 4100 Layer: 31
+Compute Box Acs: 2810 3030 4540 4630 Layer: 31
+VSS
+Pin name: double_tail_comparator_M8_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:4190 4410 5070 5160
+ACCEESSPOINT BOX:4190 4410 4540 4630
+Compute Box Acs: 4190 4410 5070 5160 Layer: 31
+Compute Box Acs: 4190 4410 4540 4630 Layer: 31
+VSS
+Pin name: double_tail_comparator_M9_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:5470 5690 4010 4100
+ACCEESSPOINT BOX:5470 5690 4540 4630
+Compute Box Acs: 5470 5690 4010 4100 Layer: 31
+Compute Box Acs: 5470 5690 4540 4630 Layer: 31
+VSS
+Pin name: double_tail_comparator_MT1_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:7120 7210 6140 6360
+ACCEESSPOINT BOX:6590 6680 6140 6360
+Compute Box Acs: 7120 7210 6140 6360 Layer: 31
+Compute Box Acs: 6590 6680 6140 6360 Layer: 31
+VSS
+Pin name: VSS
+ Layer Idx: 36
+ACCEESSPOINT BOX:-240 8970 -4110 -2310
+Compute Box Acs: -240 8970 -4110 -2310 Layer: 36
+VSS
+Pin name: double_tail_comparator_1_3_4_5_6_7_8_9_10_2_11_12_BULK
+ Layer Idx: 31
+ACCEESSPOINT BOX:495 585 580 7250
+ACCEESSPOINT BOX:7875 7965 580 7250
+ACCEESSPOINT BOX:580 7880 495 585
+ACCEESSPOINT BOX:580 7880 7245 7335
+ACCEESSPOINT BOX:495 585 495 585
+ACCEESSPOINT BOX:495 585 580 585
+ACCEESSPOINT BOX:580 585 495 585
+ACCEESSPOINT BOX:495 585 7245 7335
+ACCEESSPOINT BOX:580 585 7245 7335
+ACCEESSPOINT BOX:495 585 7245 7250
+ACCEESSPOINT BOX:7875 7965 495 585
+ACCEESSPOINT BOX:7875 7965 580 585
+ACCEESSPOINT BOX:7875 7880 495 585
+ACCEESSPOINT BOX:7875 7965 7245 7335
+ACCEESSPOINT BOX:7875 7965 7245 7250
+ACCEESSPOINT BOX:7875 7880 7245 7335
+ACCEESSPOINT BOX:495 7965 495 585
+ACCEESSPOINT BOX:495 585 495 7245
+ACCEESSPOINT BOX:495 7965 7245 7335
+ACCEESSPOINT BOX:7875 7965 495 7335
+Compute Box Acs: 495 585 580 7250 Layer: 31
+Compute Box Acs: 7875 7965 580 7250 Layer: 31
+Compute Box Acs: 580 7880 495 585 Layer: 31
+Compute Box Acs: 580 7880 7245 7335 Layer: 31
+Compute Box Acs: 495 585 495 585 Layer: 31
+Compute Box Acs: 495 585 580 585 Layer: 31
+Compute Box Acs: 580 585 495 585 Layer: 31
+Compute Box Acs: 495 585 7245 7335 Layer: 31
+Compute Box Acs: 580 585 7245 7335 Layer: 31
+Compute Box Acs: 495 585 7245 7250 Layer: 31
+Compute Box Acs: 7875 7965 495 585 Layer: 31
+Compute Box Acs: 7875 7965 580 585 Layer: 31
+Compute Box Acs: 7875 7880 495 585 Layer: 31
+Compute Box Acs: 7875 7965 7245 7335 Layer: 31
+Compute Box Acs: 7875 7965 7245 7250 Layer: 31
+Compute Box Acs: 7875 7880 7245 7335 Layer: 31
+Compute Box Acs: 495 7965 495 585 Layer: 31
+Compute Box Acs: 495 585 495 7245 Layer: 31
+Compute Box Acs: 495 7965 7245 7335 Layer: 31
+Compute Box Acs: 7875 7965 495 7335 Layer: 31
+VSS
+Pin name: double_tail_comparator_GR
+ Layer Idx: 31
+ACCEESSPOINT BOX:-225 -135 -410 8150
+ACCEESSPOINT BOX:8865 8955 -410 8150
+ACCEESSPOINT BOX:-140 8870 -495 -405
+ACCEESSPOINT BOX:-140 8870 8145 8235
+ACCEESSPOINT BOX:-225 -135 -495 -405
+ACCEESSPOINT BOX:-225 -135 -410 -405
+ACCEESSPOINT BOX:-140 -135 -495 -405
+ACCEESSPOINT BOX:-225 -135 8145 8235
+ACCEESSPOINT BOX:-140 -135 8145 8235
+ACCEESSPOINT BOX:-225 -135 8145 8150
+ACCEESSPOINT BOX:8865 8955 -495 -405
+ACCEESSPOINT BOX:8865 8955 -410 -405
+ACCEESSPOINT BOX:8865 8870 -495 -405
+ACCEESSPOINT BOX:8865 8955 8145 8235
+ACCEESSPOINT BOX:8865 8955 8145 8150
+ACCEESSPOINT BOX:8865 8870 8145 8235
+ACCEESSPOINT BOX:-225 8955 -495 -405
+ACCEESSPOINT BOX:-225 -135 -495 8145
+ACCEESSPOINT BOX:-225 8955 8145 8235
+ACCEESSPOINT BOX:8865 8955 -495 8235
+Compute Box Acs: -225 -135 -410 8150 Layer: 31
+Compute Box Acs: 8865 8955 -410 8150 Layer: 31
+Compute Box Acs: -140 8870 -495 -405 Layer: 31
+Compute Box Acs: -140 8870 8145 8235 Layer: 31
+Compute Box Acs: -225 -135 -495 -405 Layer: 31
+Compute Box Acs: -225 -135 -410 -405 Layer: 31
+Compute Box Acs: -140 -135 -495 -405 Layer: 31
+Compute Box Acs: -225 -135 8145 8235 Layer: 31
+Compute Box Acs: -140 -135 8145 8235 Layer: 31
+Compute Box Acs: -225 -135 8145 8150 Layer: 31
+Compute Box Acs: 8865 8955 -495 -405 Layer: 31
+Compute Box Acs: 8865 8955 -410 -405 Layer: 31
+Compute Box Acs: 8865 8870 -495 -405 Layer: 31
+Compute Box Acs: 8865 8955 8145 8235 Layer: 31
+Compute Box Acs: 8865 8955 8145 8150 Layer: 31
+Compute Box Acs: 8865 8870 8145 8235 Layer: 31
+Compute Box Acs: -225 8955 -495 -405 Layer: 31
+Compute Box Acs: -225 -135 -495 8145 Layer: 31
+Compute Box Acs: -225 8955 8145 8235 Layer: 31
+Compute Box Acs: 8865 8955 -495 8235 Layer: 31
+Power Net !!!
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at VSS
+[INFO] Analogkernel Route Net::voutp,
+voutp
+Pin name: double_tail_comparator_M5_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:2755 2845 1430 1650
+Compute Box Acs: 2755 2845 1430 1650 Layer: 31
+voutp
+Pin name: double_tail_comparator_M6_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:4155 4485 1200 1290
+Compute Box Acs: 4155 4485 1200 1290 Layer: 31
+voutp
+Pin name: double_tail_comparator_M7_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:2810 3030 4275 4365
+Compute Box Acs: 2810 3030 4275 4365 Layer: 31
+voutp
+Pin name: double_tail_comparator_M8_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:3960 4050 4685 5015
+Compute Box Acs: 3960 4050 4685 5015 Layer: 31
+voutp
+Pin name: double_tail_comparator_M9_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:5470 5690 4275 4365
+Compute Box Acs: 5470 5690 4275 4365 Layer: 31
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at voutp
+[INFO] Analogkernel Route Net::voutn,
+voutn
+Pin name: double_tail_comparator_M10_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:1330 1550 4805 4895
+Compute Box Acs: 1330 1550 4805 4895 Layer: 31
+voutn
+Pin name: double_tail_comparator_M5_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:2635 2965 1200 1290
+Compute Box Acs: 2635 2965 1200 1290 Layer: 31
+voutn
+Pin name: double_tail_comparator_M6_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:4275 4365 1430 1650
+Compute Box Acs: 4275 4365 1430 1650 Layer: 31
+voutn
+Pin name: double_tail_comparator_M7_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:2580 2670 4155 4485
+Compute Box Acs: 2580 2670 4155 4485 Layer: 31
+voutn
+Pin name: double_tail_comparator_M8_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:4190 4410 4805 4895
+Compute Box Acs: 4190 4410 4805 4895 Layer: 31
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at voutn
+[INFO] Analogkernel Route Net::clk,
+clk
+Pin name: double_tail_comparator_M3_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:2105 2435 6500 6590
+Compute Box Acs: 2105 2435 6500 6590 Layer: 31
+clk
+Pin name: double_tail_comparator_M4_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:4685 5015 6500 6590
+Compute Box Acs: 4685 5015 6500 6590 Layer: 31
+clk
+Pin name: double_tail_comparator_MT1_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:6735 7065 6500 6590
+Compute Box Acs: 6735 7065 6500 6590 Layer: 31
+ START EXPLORING! 
+ START EXPLORING! 
+[INFO] Net::clk routed successfully !!!
+[INFO] Analogkernel Route Net::double_tail_comparator_net3,
+double_tail_comparator_net3
+Pin name: double_tail_comparator_M1_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:2225 2315 2710 2930
+Compute Box Acs: 2225 2315 2710 2930 Layer: 31
+double_tail_comparator_net3
+Pin name: double_tail_comparator_M3_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:2225 2315 6140 6360
+Compute Box Acs: 2225 2315 6140 6360 Layer: 31
+double_tail_comparator_net3
+Pin name: double_tail_comparator_M9_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:5830 5920 4155 4485
+Compute Box Acs: 5830 5920 4155 4485 Layer: 31
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at double_tail_comparator_net3
+[INFO] Analogkernel Route Net::double_tail_comparator_net0,
+double_tail_comparator_net0
+Pin name: double_tail_comparator_M1_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:1960 2050 2710 2930
+ACCEESSPOINT BOX:2490 2580 2710 2930
+Compute Box Acs: 1960 2050 2710 2930 Layer: 31
+Compute Box Acs: 2490 2580 2710 2930 Layer: 31
+double_tail_comparator_net0
+Pin name: double_tail_comparator_M2_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:5070 5160 2710 2930
+ACCEESSPOINT BOX:4540 4630 2710 2930
+Compute Box Acs: 5070 5160 2710 2930 Layer: 31
+Compute Box Acs: 4540 4630 2710 2930 Layer: 31
+double_tail_comparator_net0
+Pin name: double_tail_comparator_MT1_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:6855 6945 6140 6360
+Compute Box Acs: 6855 6945 6140 6360 Layer: 31
+ START EXPLORING! 
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at double_tail_comparator_net0
+[INFO] Analogkernel Route Net::double_tail_comparator_net1,
+double_tail_comparator_net1
+Pin name: double_tail_comparator_M10_1
+ Layer Idx: 31
+ACCEESSPOINT BOX:1690 1780 4685 5015
+Compute Box Acs: 1690 1780 4685 5015 Layer: 31
+double_tail_comparator_net1
+Pin name: double_tail_comparator_M2_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:4805 4895 2710 2930
+Compute Box Acs: 4805 4895 2710 2930 Layer: 31
+double_tail_comparator_net1
+Pin name: double_tail_comparator_M4_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:4805 4895 6140 6360
+Compute Box Acs: 4805 4895 6140 6360 Layer: 31
+ START EXPLORING! 
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at double_tail_comparator_net1
+[INFO] Analogkernel Route Net::double_tail_comparator_net2,
+double_tail_comparator_net2
+Pin name: double_tail_comparator_M5_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:3020 3110 1430 1650
+ACCEESSPOINT BOX:2490 2580 1430 1650
+Compute Box Acs: 3020 3110 1430 1650 Layer: 31
+Compute Box Acs: 2490 2580 1430 1650 Layer: 31
+double_tail_comparator_net2
+Pin name: double_tail_comparator_M6_2
+ Layer Idx: 31
+ACCEESSPOINT BOX:4010 4100 1430 1650
+ACCEESSPOINT BOX:4540 4630 1430 1650
+Compute Box Acs: 4010 4100 1430 1650 Layer: 31
+Compute Box Acs: 4540 4630 1430 1650 Layer: 31
+double_tail_comparator_net2
+Pin name: double_tail_comparator_MT2_0
+ Layer Idx: 31
+ACCEESSPOINT BOX:6855 6945 2710 2930
+Compute Box Acs: 6855 6945 2710 2930 Layer: 31
+ START EXPLORING! 
+Cost Too much!!!
+200020
+FUCK OUT!!! FAILED WITH DRC
+AnalogGridRoute failed at double_tail_comparator_net2
+[INFO] Finish detailed routing.
+[INFO] Finish in 175588 ms.
+[INFO] Start writing routing output... 
+[INFO] Wrote route wires JSON: /content/panda_route_retry_20261116T091130Z/routing_result/double_tail_comparator.route_wires.json
+[INFO] Finish routing placement.

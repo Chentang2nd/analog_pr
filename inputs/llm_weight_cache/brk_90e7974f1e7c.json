@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "top_cell": "brk",
+    "cache_key": "90e7974f1e7c",
+    "source": "topological_fallback",
+    "cli_used": null,
+    "llm_cli_requested": "off",
+    "sym_net_pairs": [],
+    "errors": [],
+    "created_utc": "2026-12-08T12:17:14.550809+00:00"
+  },
+  "nets": {
+    "VDD": {
+      "net_name": "VDD",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "power",
+      "reason": "Supply rail clamped to zero routing parasitic penalty."
+    },
+    "VSS": {
+      "net_name": "VSS",
+      "w_c": 0.0,
+      "w_r": 0.0,
+      "is_aggressor": false,
+      "role": "ground",
+      "reason": "Ground rail clamped to zero routing parasitic penalty."
+    },
+    "a": {
+      "net_name": "a",
+      "w_c": 5.0,
+      "w_r": 8.0,
+      "is_aggressor": false,
+      "role": "tail_node",
+      "reason": "Shared tail/current-path node; IR-drop and source-degeneration resistance critical."
+    },
+    "b": {
+      "net_name": "b",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    },
+    "c": {
+      "net_name": "c",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    },
+    "d": {
+      "net_name": "d",
+      "w_c": 5.0,
+      "w_r": 4.0,
+      "is_aggressor": false,
+      "role": "signal",
+      "reason": "General analog signal net."
+    }
+  }
+}
